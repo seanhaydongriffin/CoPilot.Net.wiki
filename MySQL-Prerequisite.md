@@ -48,3 +48,16 @@ Click **Apply**. You should see the NPAUTO01 user now in the User Accounts as pe
 
 # Configuration for CoPilot
 
+Download the MySQL dump of the control_automation_machine schema from the Github release of CoPilot.  It will be named **control_automation_machine_Dumpxxxxxxxx.sql**.  See link below for latest CoPilot release ...
+
+[https://github.com/seanhaydongriffin/CoPilot.Net/releases/latest](https://github.com/seanhaydongriffin/CoPilot.Net/releases/latest)
+
+In the MySQL Workbench (should be open following the Installation section above) select **Server** -> **Data Import**.  
+Select **Import from Self-Contained File** and browse and select the **control_automation_machine_Dumpxxxxxxxx.sql** file you downloaded above.
+Click **New...** to create a new target schema for this import.  Enter the name **control_automation_machine** and click **OK**.  
+Click **Start Import**.
+
+Visit the **Schemas** tab in the **Navigator** panel (on the left) and click the small **Refresh** button at the top.  The schema named **control_automation_machine** should be displayed as follows...
+
+
+
