@@ -57,7 +57,7 @@ Select **Import from Self-Contained File** and browse and select the **control_a
 Click **New...** to create a new target schema for this import.  Enter the name **control_automation_machine** and click **OK**.  
 Click **Start Import**.
 
-Repeat the steps above for the **dummy_release_1_se_project_Dumpxxxxxxxx.sql** file and enter the name **dummy_release_1_se_project** for the new target schema.
+Repeat the steps above for the **dummy_release_1_se_project_Dumpxxxxxxxx.sql** file and using the name **dummy_release_1_se_project** for the new target schema.
 
 Visit the **Schemas** tab in the **Navigator** panel (on the left) and click the small **Refresh** button at the top.  The schemas named **control_automation_machine** and **dummy_release_1_se_project** should be displayed as follows...
 
