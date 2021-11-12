@@ -46,9 +46,9 @@ Click **Users and Privileges**. Click **Add Account**. Type **NPAUTO01** for **L
 
 Click **Apply**. You should see the NPAUTO01 user now in the User Accounts as per following screenshot.
 
-# Configuration for CoPilot
+# First Time Configuration for CoPilot
 
-Download the MySQL dump of the control_automation_machine schema from the Github release of CoPilot.  It will be named **control_automation_machine_Dumpxxxxxxxx.sql**.  See link below for latest CoPilot release ...
+Download the MySQL dumps named **control_automation_machine_Dumpxxxxxxxx.sql** and **dummy_release_1_se_project_Dumpxxxxxxxx.sql** for the release of CoPilot you are using.  For example see the link below for latest CoPilot release ...
 
 [https://github.com/seanhaydongriffin/CoPilot.Net/releases/latest](https://github.com/seanhaydongriffin/CoPilot.Net/releases/latest)
 
@@ -57,7 +57,9 @@ Select **Import from Self-Contained File** and browse and select the **control_a
 Click **New...** to create a new target schema for this import.  Enter the name **control_automation_machine** and click **OK**.  
 Click **Start Import**.
 
-Visit the **Schemas** tab in the **Navigator** panel (on the left) and click the small **Refresh** button at the top.  The schema named **control_automation_machine** should be displayed as follows...
+Repeat the steps above for the **dummy_release_1_se_project_Dumpxxxxxxxx.sql** file and enter the name **dummy_release_1_se_project** for the new target schema.
+
+Visit the **Schemas** tab in the **Navigator** panel (on the left) and click the small **Refresh** button at the top.  The schemas named **control_automation_machine** and **dummy_release_1_se_project** should be displayed as follows...
 
 
 
