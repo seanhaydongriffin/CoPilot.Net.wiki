@@ -31,6 +31,8 @@ Click **Next**. Continue installation with defaults until complete. Allow MySQL 
 
 In **MySQL Workbench**, test the connection by double-clicking on **Local instance MySQLXX**. You will be prompted for the root password. Enter the password you set for root above. If successful you should see a window like this ...
 
+
+
 The following is optional and only needed for greater security.  For an internal TestRight setup skip the following.
 
 We now need to create the standard user with read + write access that Control Selenium Machine requires.
