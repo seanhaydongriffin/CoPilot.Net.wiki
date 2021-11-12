@@ -33,19 +33,18 @@ In **MySQL Workbench**, test the connection by double-clicking on **Local instan
 
 ![](https://github.com/seanhaydongriffin/CoPilot.Net/blob/main/wiki/image-20211112-102250.png)
 
-The following is optional and only needed for greater security.  For an internal TestRight setup skip the following.
+The following is optional and only needed for greater security.
 
 We now need to create the standard user with read + write access that Control Selenium Machine requires.
 
-Click Users and Privileges. Click Add Account. Type NPAUTO01 for Login Name and the same for Password and Confirm Password. In the Administrative Roles tab, under Global Privileges select only the following:
+Click **Users and Privileges**. Click **Add Account**. Type **NPAUTO01** for **Login Name** and the same for Password and Confirm Password. In the **Administrative Roles** tab, under **Global Privileges** select only the following:
 
-    DELETE
+* DELETE
+* INSERT
+* SELECT
+* UPDATE
 
-    INSERT
+Click **Apply**. You should see the NPAUTO01 user now in the User Accounts as per following screenshot.
 
-    SELECT
+# Configuration for CoPilot
 
-    UPDATE
-
-Click Apply. You should see the NPAUTO01 user now in the User Accounts as per following screenshot.
-Configuration for CoPilot
