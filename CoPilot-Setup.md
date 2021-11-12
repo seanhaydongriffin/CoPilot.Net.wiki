@@ -26,3 +26,14 @@ The first time you run CoPilot the Main GUI should display with a blank list of 
 
 ![](https://github.com/seanhaydongriffin/CoPilot.Net/blob/main/wiki/image-20211112-130350.png)
 
+Test your database connection by clicking the **Create** button.  A **Machine - Create** window should display.  Enter the following details...
+
+* First Name = Test
+* Host Type = Runtime
+* Host Name = localhost
+* Comment = <leave blank>
+
+as follows ...
+
+![](https://github.com/seanhaydongriffin/CoPilot.Net/blob/main/wiki/image-20211112-130842.png)
+
