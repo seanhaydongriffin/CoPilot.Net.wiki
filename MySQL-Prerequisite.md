@@ -1,6 +1,8 @@
 # Installation
 
-Check if MySQL is already installed. Go to the Windows **Start **-> **All Programs** menu, and if **MySQL** already exists then you don't need to continue.
+MySQL is the database used by CoPilot.  It should be installed on a computer / server on the same network running CoPilot as a pre-requisite and the TCP/IP port 3306 for MySQL should be open.  If setting up CoPilot on a local LAN or single computer then your local PC may be used.
+
+Check if MySQL is already installed. Go to the Windows **Start** -> **All Programs** menu, and if **MySQL** already exists then you don't need to continue.
 
 Install MySQL Community version.  The following link installs MySQL v5.7 which is known to be compatible with all versions of CoPilot …
 
