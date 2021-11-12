@@ -16,4 +16,13 @@ In the **Database** panel enter the hostname of the MySQL instance in the **Host
 In the **Username** field enter the username of the DB Admin account you created in MySQL (see [MySQL Prerequisite](https://github.com/seanhaydongriffin/CoPilot.Net/wiki/MySQL-Prerequisite)).
 In the **Password** field enter the password of the DB Admin account you created in MySQL (see [MySQL Prerequisite](https://github.com/seanhaydongriffin/CoPilot.Net/wiki/MySQL-Prerequisite)).
 
+Close the Settings app to save your changes (above).
+
+# Testing your Database Connection
+
+Run **C:\CoPilot.Net\CoPilot.exe**.
+
+The first time you run CoPilot the Main GUI should display with a blank list of Machines and no error or message in the status bar.
+
+
 
