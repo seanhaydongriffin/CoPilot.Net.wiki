@@ -61,5 +61,5 @@ Repeat the steps above for the **dummy_release_1_se_project_Dumpxxxxxxxx.sql** f
 
 Visit the **Schemas** tab in the **Navigator** panel (on the left) and click the small **Refresh** button at the top.  The schemas named **control_automation_machine** and **dummy_release_1_se_project** should be displayed as follows...
 
-
+![](https://github.com/seanhaydongriffin/CoPilot.Net/blob/main/wiki/image-20211112-113235.png)
 
