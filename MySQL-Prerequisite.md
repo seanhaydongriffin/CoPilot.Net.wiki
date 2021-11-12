@@ -31,7 +31,7 @@ Click **Next**. Continue installation with defaults until complete. Allow MySQL 
 
 In **MySQL Workbench**, test the connection by double-clicking on **Local instance MySQLXX**. You will be prompted for the root password. Enter the password you set for root above. If successful you should see a window like this ...
 
-
+![](https://github.com/seanhaydongriffin/CoPilot.Net/blob/main/wiki/image-20211112-102250.png)
 
 The following is optional and only needed for greater security.  For an internal TestRight setup skip the following.
 
