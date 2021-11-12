@@ -22,7 +22,7 @@ Close the Settings app to save your changes (above).
 
 Run **C:\CoPilot.Net\CoPilot.exe**.
 
-The first time you run CoPilot the Main GUI should display with a blank list of Machines and no error or message in the status bar.
+The first time you run CoPilot the Main GUI should display with a blank list of Machines and no message (error) in the status bar as follows ...
 
-
+![](https://github.com/seanhaydongriffin/CoPilot.Net/blob/main/wiki/image-20211112-130350.png)
 
