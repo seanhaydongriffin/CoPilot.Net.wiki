@@ -15,15 +15,15 @@
 
 # CoPilot App
 
-* [[Getting Started|User Interface]]
-* [[User Interface|User Interface]]
-  * [[Main GUI|Installation]]
+* [[Getting Started|CoPilot#getting-started]]
+* [[User Interface|CoPilot#user-interface]]
+  * [[Main GUI|CoPilot#main-gui]]
 
 # Running Exe Group App
 
-* [[Getting Started|User Interface]]
-* [[User Interface|User Interface]]
-  * [[Main GUI|Installation]]
+* [[Getting Started|Running-Exe-Group#getting-started]]
+* [[User Interface|Running-Exe-Group#user-interface]]
+  * [[Main GUI|Running-Exe-Group#main-gui]]
 
 
 xxxx
