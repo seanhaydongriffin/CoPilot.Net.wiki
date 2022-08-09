@@ -12,4 +12,4 @@
 
 ## Manage Execution Groups GUI
 
-![image](https://user-images.githubusercontent.com/28795922/183588580-ba6bf459-a7fb-4b2e-bc8c-ba85632a0d90.png)
+![image](https://user-images.githubusercontent.com/28795922/183588691-1e7be46d-95e3-4389-bec2-db8b1a67c517.png)
