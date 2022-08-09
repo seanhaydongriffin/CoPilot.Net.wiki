@@ -1,7 +1,7 @@
 # Getting Started
 
 * [[Installation|Installation]]
-  * [[MySQL|MySQL]]
+  * [[MySQL|Installation#mysql]]
   * [[CoPilot|CoPilot]]
 * [[Settings|Settings]]
 * [[Testing Your Database Connection|Testing-your-Database-Connection]]
