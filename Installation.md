@@ -1,6 +1,6 @@
-# MySQL
-
 CoPilot requires MySQL as its Test Management Repository.
+
+# MySQL
 
 Check if MySQL is already installed. Go to the Windows Start -> All Programs menu, and if MySQL already exists then you don't need to continue.
 
