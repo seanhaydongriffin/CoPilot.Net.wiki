@@ -4,7 +4,7 @@
   * [[MySQL|MySQL]]
   * [[CoPilot|CoPilot]]
 * [[Settings|Setting-Up-The-App#settings]]
-* [[Testing Your Database Connection|Setting-Up-The-App#testing-your-database-connection]]
+* [[Testing Your Database Connection|Testing-your-Database-Connection]]
 
 # Running The App
 
