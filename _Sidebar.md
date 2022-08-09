@@ -1,9 +1,9 @@
 # Getting Started
 
-* [[Installation|Setting-Up-The-App#installation]]
+* [[Installation|Installation]]
   * [[MySQL|MySQL]]
   * [[CoPilot|CoPilot]]
-* [[Settings|Setting-Up-The-App#settings]]
+* [[Settings|Settings]]
 * [[Testing Your Database Connection|Testing-your-Database-Connection]]
 
 # Running The App
