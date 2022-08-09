@@ -22,9 +22,9 @@ Close the Settings app to save your changes (above).
 
 | Widget | Description |
 | --- | --- |
-| Hostname | The name of the computer (server) hosting the CoPilot database |
-| Username | The name of the user (DB admin) to connect to the CoPilot database |
-| Password | The password of the user (DB admin) to connect to the CoPilot database |
+| **Hostname** | The name of the computer (server) hosting the CoPilot database |
+| **Username** | The name of the user (DB admin) to connect to the CoPilot database |
+| **Password** | The password of the user (DB admin) to connect to the CoPilot database |
 
 ### Machine panel
 
@@ -40,11 +40,11 @@ See xxx for more details on deployments (and the relationship to the source cont
 
 | Widget | Description |
 | --- | --- |
-| Username | The name of the user to connect to the source control product |
-| Password | The password of the user to connect to the source control product |
-| URL | The URL of the source control repository |
-| Product | The source control product used by CoPilot |
-| Deployment Branch | The name of the source control branch to deploy from |
+| **Username** | The name of the user to connect to the source control product |
+| **Password** | The password of the user to connect to the source control product |
+| **URL** | The URL of the source control repository |
+| **Product** | The source control product used by CoPilot |
+| **Deployment Branch** | The name of the source control branch to deploy from |
 
 ### Device Notifications panel
 
@@ -52,22 +52,22 @@ See xxx for more details on device notifications.
 
 | Widget | Description |
 | --- | --- |
-| Prowl API key | The API key connect to Prowl |
+| **Prowl API key** | The API key connect to Prowl |
 
 ### RFT panel
 
 | Widget | Description |
 | --- | --- |
-| App Path | The path to the RFT application used by CoPilot |
-| JRE Path | The path to the JRE (Java Runtime Environment) for RFT |
-| Clean | If checked RFT will be run with a clean configuration |
+| **App Path** | The path to the RFT application used by CoPilot |
+| **JRE Path** | The path to the JRE (Java Runtime Environment) for RFT |
+| **Clean** | If checked RFT will be run with a clean configuration |
 
 ### Selenium panel
 
 | Widget | Description |
 | --- | --- |
-| App Path | The path to the Selenium tools used by CoPilot |
-| JRE Path | The path to the JRE (Java Runtime Environment) for Selenium |
-| Clean | If checked Selenium will be run with a clean configuration |
+| **App Path** | The path to the Selenium tools used by CoPilot |
+| **JRE Path** | The path to the JRE (Java Runtime Environment) for Selenium |
+| **Clean** | If checked Selenium will be run with a clean configuration |
 
-_Debug Mode is Deprecated. Superseded by other logging features (see xxx)._
+_**Debug Mode** is Deprecated. Superseded by other logging features (see xxx)._
