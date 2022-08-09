@@ -23,31 +23,24 @@ In **Type and Networking** select a **Config Type** of **Server Computer**, and 
 
 Click **Next**.
 
-In Windows Service keep the defaults (Configure MySQL Server as a Windows Service, Start the MySQL Server at System Startup and Run Windows Service as Standard System Account all selected).
+In **Windows Service** keep the defaults (**Configure MySQL Server as a Windows Service**, **Start the MySQL Server at System Startup** and **Run Windows Service as Standard System Account** all selected).
 
-Click Next. Ingore Plugins and Extensions and click Next. Continue installation with defaults until complete. Allow MySQL Workbench to start after installation.
+Click **Next**. Ignore **Plugins and Extensions** and click **Next**. Continue installation with defaults until complete. Allow MySQL Workbench to start after installation.
 
-In MySQL Workbench, test the connection by double-clicking on Local instance MySQLXX. You will be prompted for the root password. Enter the password you set for root above. If successful you should see a window like this ...
-
-</P>< p>
+In **MySQL Workbench**, test the connection by double-clicking on **Local instance MySQLXX**. You will be prompted for the root password. Enter the password you set for root above. If successful you should see a window like this ...
 
 We now need to create the standard user with read + write access that Control Selenium Machine requires.
 
-Click Users and Privileges. Click Add Account. Type NPAUTO01 for Login Name and the same for Password and Confirm Password. In the Administrative Roles tab, under Global Privileges select only the following:
+Click **Users and Privileges**. Click **Add Account**. Type **NPAUTO01** for Login Name and the same for **Password** and **Confirm Password**. In the **Administrative Roles** tab, under **Global Privileges** select only the following:
 
-    DELETE
-    INSERT
-    SELECT
-    UPDATE
+* DELETE
+* INSERT
+* SELECT
+* UPDATE
 
-Click Apply. You should see the NPAUTO01 user now in the User Accounts as per following screenshot.
-
-</P>< p>
-
-
+Click **Apply**. You should see the **NPAUTO01** user now in the **User Accounts** as per following screenshot.
 
 # CoPilot
-
 
 Download and run the latest installer for CoPilot (setup.exe) from Github to all your test automation computers (including your own PC) from this location:
 
