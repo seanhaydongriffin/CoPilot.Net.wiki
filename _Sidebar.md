@@ -2,7 +2,7 @@
 
 * [[Installation|Installation]]
   * [[MySQL|Installation#mysql]]
-  * [[CoPilot|CoPilot]]
+  * [[CoPilot|Installation#copilot]]
 * [[Settings|Settings]]
 * [[Testing Your Database Connection|Testing-your-Database-Connection]]
 
