@@ -16,3 +16,4 @@ Close the Settings app to save your changes (above).
 
 ## Main GUI
 
+![image](https://user-images.githubusercontent.com/28795922/183576372-74187709-ee9d-46f2-bcdc-3557f9a5f8cc.png)
