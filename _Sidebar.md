@@ -17,7 +17,7 @@
 * [[User Interface|User Interface]]
   * [[Main GUI|Installation]]
 
-# Running App
+# Running Exe Group App
 
 * [[User Interface|User Interface]]
   * [[Main GUI|Installation]]
