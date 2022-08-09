@@ -25,5 +25,11 @@
 * [[User Interface|Running-Exe-Group#user-interface]]
   * [[Main GUI|Running-Exe-Group#main-gui]]
 
+# Adapter App
+
+* [[Getting Started|Adapter#getting-started]]
+* [[User Interface|Adapter#user-interface]]
+  * [[Main GUI|Adapter#main-gui]]
+
 
 xxxx
