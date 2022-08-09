@@ -4,3 +4,5 @@
 
 **Please use the sidebar on the right to navigate through this WIKI.**
 
+[CoPilot.Net](../..) is a Windows open-source based project to automate functional QA tests.
+
