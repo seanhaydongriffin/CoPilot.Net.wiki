@@ -9,3 +9,8 @@ In the **Username** field enter the username of the DB Admin account you created
 In the **Password** field enter the password of the DB Admin account you created in MySQL (see [MySQL Prerequisite](https://github.com/seanhaydongriffin/CoPilot.Net/wiki/MySQL-Prerequisite)).
 
 Close the Settings app to save your changes (above).
+
+# User Interface
+
+## Main GUI
+
