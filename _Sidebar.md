@@ -6,8 +6,9 @@
 * [[Settings|Settings]]
 * [[Testing Your Database Connection|Testing-your-Database-Connection]]
 
-# Running The App
+# User Interface
 
+* [[Main GUI|Installation]]
 
 # FAQ
 
