@@ -9,9 +9,9 @@
 
 # Settings App
 
-* [[Getting Started|User Interface]]
-* [[User Interface|User Interface]]
-  * [[Main GUI|Installation]]
+* [[Getting Started|Settings#getting-started]]
+* [[User Interface|Settings#user-interface]]
+  * [[Main GUI|Settings#main-gui]]
 
 # CoPilot App
 
