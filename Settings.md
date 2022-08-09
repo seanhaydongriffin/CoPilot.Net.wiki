@@ -17,3 +17,49 @@ Close the Settings app to save your changes (above).
 ## Main GUI
 
 ![image](https://user-images.githubusercontent.com/28795922/183586232-94b112f2-5b7c-4eb4-b207-9b5b6cfb3544.png)
+
+### Database panel
+
+| Widget | Description |
+| --- | --- |
+| Hostname | The name of the computer (server) hosting the CoPilot database |
+| Username | The name of the user (DB admin) to connect to the CoPilot database |
+| Password | The password of the user (DB admin) to connect to the CoPilot database |
+
+### Machine panel
+
+Deprecated. Superceded by other products on the market (see xxx).
+
+### RDP panel
+
+Deprecated. Superceded by other products on the market (see xxx).
+
+### Source Control panel
+
+See xxx for more details on deployments (and the relationship to the source control product).
+
+| Widget | Description |
+| --- | --- |
+| Username | The name of the user to connect to the source control product |
+| Password | The password of the user to connect to the source control product |
+| URL | The URL of the source control repository |
+| Product | The source control product used by CoPilot |
+| Deployment Branch | The name of the source control branch to deploy from |
+
+### Device Notifications panel
+
+See xxx for more details on device notifications.
+
+| Widget | Description |
+| --- | --- |
+| Prowl API key | The API key connect to Prowl |
+
+
+
+
+| Widget | Description |
+| --- | --- |
+| Hostname | The name of the computer (server) hosting the CoPilot database |
+| Username | The name of the user (DB admin) to connect to the CoPilot database |
+| Username | The password of the user (DB admin) to connect to the CoPilot database |
+
