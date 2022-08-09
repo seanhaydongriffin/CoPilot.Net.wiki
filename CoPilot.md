@@ -6,6 +6,16 @@
 
 ![image](https://user-images.githubusercontent.com/28795922/183586692-808569d2-63bf-4ea0-801c-306b6846d685.png)
 
+### Machines panel
+
+| Widget | Description |
+| --- | --- |
+| **Hostname** | The name of the computer (server) hosting the CoPilot database |
+| **Username** | The name of the user (DB admin) to connect to the CoPilot database |
+| **Password** | The password of the user (DB admin) to connect to the CoPilot database |
+
+
+
 ## Manage Test Artifacts GUI
 
 ![image](https://user-images.githubusercontent.com/28795922/183586916-1e7237dc-12c6-464a-b569-241d24c6ecf8.png)
