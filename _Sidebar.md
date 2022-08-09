@@ -6,10 +6,20 @@
 * [[Settings|Settings]]
 * [[Testing Your Database Connection|Testing-your-Database-Connection]]
 
-# User Interface
+# Settings App
 
-* [[Main GUI|Installation]]
+* [[User Interface|User Interface]]
+  * [[Main GUI|Installation]]
 
-# FAQ
+# CoPilot App
+
+* [[User Interface|User Interface]]
+  * [[Main GUI|Installation]]
+
+# Running Execution Group App
+
+* [[User Interface|User Interface]]
+  * [[Main GUI|Installation]]
+
 
 xxxx
