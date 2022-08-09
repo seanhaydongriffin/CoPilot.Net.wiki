@@ -10,11 +10,26 @@
 
 | Widget | Description |
 | --- | --- |
-| **Hostname** | The name of the computer (server) hosting the CoPilot database |
-| **Username** | The name of the user (DB admin) to connect to the CoPilot database |
-| **Password** | The password of the user (DB admin) to connect to the CoPilot database |
-
-
+| **ID** (column) | The identifier of the host machine |
+| **First Name** (column) | The label / nickname of the host machine |
+| **Host Type** (column) | The type of host |
+| **Name** (column) | The (computer) name of the host machine |
+| **Last Boot Time** (column) | The last time the machine was booted |
+| **Comment** (column) | A comment regarding this host machine |
+| **Create** (button) | Add the details of an existing machine to CoPilot |
+| **Update** (button) | Updated the details of the selected machine |
+| **Archive** (button) | Archive (soft delete) the selected machine from CoPilot |
+| **Refresh** (button) | Refresh the list of machines |
+| **Ping** (button) | Ping the selected machine |
+| **Refresh Last Boot Time** (button) | Refresh the last boot time of the selected machine |
+| **Start** (button) | Start the selected machine (see xxx for more details) |
+| **Save** (button) | Save (the state of) the selected machine (see xxx for more details) |
+| **Stop** (button) | Stop the selected machine (see xxx for more details) |
+| **Restart** (button) | Restart the selected machine (see xxx for more details) |
+| **Interact via Citrix Receiver** (button) | _Deprecated_ |
+| **Interact via Remote Desktop** (button) | _Deprecated_ |
+| **View via VNC** (button) | _Deprecated_ |
+| **Interact via VNC** (button) | _Deprecated_ |
 
 ## Manage Test Artifacts GUI
 
