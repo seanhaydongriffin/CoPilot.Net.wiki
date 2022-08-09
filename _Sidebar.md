@@ -33,5 +33,6 @@
 * [[User Interface|Adapter#user-interface]]
   * [[Main GUI|Adapter#main-gui]]
 
+# FAQ
 
-xxxx
+* [[TBD|FAQ]]
