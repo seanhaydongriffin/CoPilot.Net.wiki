@@ -54,12 +54,20 @@ See xxx for more details on device notifications.
 | --- | --- |
 | Prowl API key | The API key connect to Prowl |
 
-
-
+### RFT panel
 
 | Widget | Description |
 | --- | --- |
-| Hostname | The name of the computer (server) hosting the CoPilot database |
-| Username | The name of the user (DB admin) to connect to the CoPilot database |
-| Username | The password of the user (DB admin) to connect to the CoPilot database |
+| App Path | The path to the RFT application used by CoPilot |
+| JRE Path | The path to the JRE (Java Runtime Environment) for RFT |
+| Clean | If checked RFT will be run with a clean configuration |
 
+### Selenium panel
+
+| Widget | Description |
+| --- | --- |
+| App Path | The path to the Selenium tools used by CoPilot |
+| JRE Path | The path to the JRE (Java Runtime Environment) for Selenium |
+| Clean | If checked Selenium will be run with a clean configuration |
+
+_Debug Mode is Deprecated. Superseded by other logging features (see xxx)._
