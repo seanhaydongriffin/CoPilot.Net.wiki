@@ -1,5 +1,3 @@
-# Settings
-
 The first time you use CoPilot you should open the Settings app and configure it's connections before use.
 
 Run **C:\CoPilot.Net\Settings.exe**.
