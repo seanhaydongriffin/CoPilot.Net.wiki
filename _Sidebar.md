@@ -9,16 +9,19 @@
 
 # Settings App
 
+* [[Getting Started|User Interface]]
 * [[User Interface|User Interface]]
   * [[Main GUI|Installation]]
 
 # CoPilot App
 
+* [[Getting Started|User Interface]]
 * [[User Interface|User Interface]]
   * [[Main GUI|Installation]]
 
 # Running Exe Group App
 
+* [[Getting Started|User Interface]]
 * [[User Interface|User Interface]]
   * [[Main GUI|Installation]]
 
