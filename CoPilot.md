@@ -9,7 +9,7 @@
 ### Machines panel
 
 | Widget | Type | Description |
-| --- | --- |
+| --- | --- | --- |
 | **ID** | Column | The identifier of the host machine |
 | **First Name** | Column | The label / nickname of the host machine |
 | **Host Type** | Column | The type of host |
