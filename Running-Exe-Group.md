@@ -6,9 +6,9 @@
 
 ![image](https://user-images.githubusercontent.com/28795922/183589927-5dc8e10d-80a0-42ef-8b9c-0563b3fce24e.png)
 
-### Header fields
+### Header (top) panel
 
-| Field | Description |
+| Widget | Description |
 | --- | --- |
 | Project ID | The identifier of the project |
 | Project Schema | The name of the schema for the project |
@@ -28,7 +28,32 @@
 
 ### Scripts grid
 
-| Field | Description |
+| Widget | Description |
 | --- | --- |
 | ID | The identifier of the script within the execution group |
+| Host Name | The name of the host assigned to run the script |
+| Script ID | The identifier of the script |
+| Script Name | The full (qualified) name of the script |
+| Sel | the selector |
+| Pre Run Delay | an optional delay (in mm:ss) prior to running the script |
+| State | The current state of the script in this run - ie. Not Run / In Progress / Failed / Passed |
+| Excl | Indicates if the script if excluded from the run |
+| Date | The date associated with the state of the script in this run |
+
+### Overall panel
+
+| Widget | Description |
+| --- | --- |
+| Status | The current status of the run overall |
+| Progress | The percentage of the run completed so far |
+
+### Script State panel
+
+| Widget | Description |
+| --- | --- |
+| Status | The current status of the run overall |
+| Not Run | Change the state of the selected script(s) to Not Run |
+| Passed | Change the state of the selected script(s) to Passed |
+| Failed | Change the state of the selected script(s) to Failed |
+| Excluded | Change the state of the selected script(s) to Excluded |
 
