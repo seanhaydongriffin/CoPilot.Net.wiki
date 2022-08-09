@@ -26,19 +26,19 @@
 | Auto Stop Tests | When checked will abort (fail) the entire run should any single script fail |
 | Device Notification | When checked will send a notification of the results of the run to a given device (see xxx for more details) |
 
-### Scripts grid
+### Scripts panel
 
 | Widget | Description |
 | --- | --- |
-| ID | The identifier of the script within the execution group |
-| Host Name | The name of the host assigned to run the script |
-| Script ID | The identifier of the script |
-| Script Name | The full (qualified) name of the script |
-| Sel | the selector |
-| Pre Run Delay | an optional delay (in mm:ss) prior to running the script |
-| State | The current state of the script in this run - ie. Not Run / In Progress / Failed / Passed |
-| Excl | Indicates if the script if excluded from the run |
-| Date | The date associated with the state of the script in this run |
+| ID (column) | The identifier of the script within the execution group |
+| Host Name (column) | The name of the host assigned to run the script |
+| Script ID (column) | The identifier of the script |
+| Script Name (column) | The full (qualified) name of the script |
+| Sel (column) | the selector |
+| Pre Run Delay (column) | an optional delay (in mm:ss) prior to running the script |
+| State (column) | The current state of the script in this run - ie. Not Run / In Progress / Failed / Passed |
+| Excl (column) | Indicates if the script if excluded from the run |
+| Date (column) | The date associated with the state of the script in this run |
 
 ### Overall panel
 
