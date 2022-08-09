@@ -18,6 +18,8 @@
 * [[Getting Started|CoPilot#getting-started]]
 * [[User Interface|CoPilot#user-interface]]
   * [[Main GUI|CoPilot#main-gui]]
+  * [[Manage Test Artifacts GUI|CoPilot#manage-test-artifacts-gui]]
+  * [[Manage Execution Groups GUI|CoPilot#manage-execution-groups-gui]]
 
 # Running Exe Group App
 
