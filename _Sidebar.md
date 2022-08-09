@@ -1,10 +1,10 @@
 # Getting Started
 
-* [[Installation|Installation]]
+* [[Installation]]
   * [[MySQL|Installation#mysql]]
   * [[CoPilot|Installation#copilot]]
-* [[Settings|Settings]]
-* [[Testing Your Database Connection|Testing-your-Database-Connection]]
+* [[Settings]]
+* [[Testing Your Database Connection]]
 * [[The Application Suite]]
 
 # Settings App
