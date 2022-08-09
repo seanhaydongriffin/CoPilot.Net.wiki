@@ -28,11 +28,11 @@ Close the Settings app to save your changes (above).
 
 ### Machine panel
 
-Deprecated. Superceded by other products on the market (see xxx).
+_Deprecated. Superseded by other products on the market (see xxx)._
 
 ### RDP panel
 
-Deprecated. Superceded by other products on the market (see xxx).
+_Deprecated. Superseded by other products on the market (see xxx)._
 
 ### Source Control panel
 
