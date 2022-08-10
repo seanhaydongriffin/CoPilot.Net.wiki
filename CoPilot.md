@@ -174,17 +174,14 @@
 | Test Env ID | Textbox | The identifier of the test environment |
 | Test Env Path / Name | Textbox | The name of the test environment |
 | Test Env Select | Button | Select the test environment (see xxx for managing iterations) |
-
-| Environment Name | Textbox | The name of the (test) environment |
-| External Project ID | Textbox | The identifier of the external (test) project |
-| External Project Name | Textbox | The name of the external (test) project |
-| External Plan ID | Textbox | The identifier of the external (test) plan |
-| External Plan Name | Textbox | The name of the external (test) plan |
+| Auto Stop Tests | Checkbox | If checked then the execution group overall will abort (fail) should any script fail during the run |
+| Auto Archive Script Logs | Checkbox | If checked then script logs will be automatically archived offline (to local disk) |
+| External Project ID | Textbox | The identifier of the associated (test) project in the external test mgt tool |
+| External Project Path / Name | Textbox | The name of the associated (test) project in the external test mgt tool |
+| External Plan ID | Textbox | The identifier of the associated (test) plan in the external test mgt tool |
+| External Plan Path / Name | Textbox | The name of the associated (test) plan in the external test mgt tool |
 | External Exe Rec / Run ID | Textbox | The identifier of the associated execution record / (test) run in the external test mgt tool |
-| External Exe Rec / Run Name | Textbox | The name of the associated external execution record / (test) run in the external test mgt tool |
-| Auto Send Results | Checkbox | When checked will send the results of the run to the external test mgt tool based on the external fields above |
-| Auto Stop Tests | Checkbox | When checked will abort (fail) the entire run should any single script fail |
-| Device Notification | Checkbox | When checked will send a notification of the results of the run to a given device (see xxx for more details) |
+| External Exe Rec / Run Path / Name | Textbox | The name of the associated external execution record / (test) run in the external test mgt tool |
 
 ### Update Execution Group GUI
 
