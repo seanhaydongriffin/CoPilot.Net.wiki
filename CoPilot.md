@@ -35,7 +35,7 @@
 
 ![image](https://user-images.githubusercontent.com/28795922/183586916-1e7237dc-12c6-464a-b569-241d24c6ecf8.png)
 
-### Project panel
+**Project panel**
 
 | Widget | Type | Description |
 | --- | --- | --- |
@@ -43,7 +43,7 @@
 | **Path** | Combobox | The local path to the project |
 | **Ext App** | Textbox | The name of the external application associated with CoPilot |
 
-### External Project panel
+**External Project panel**
 
 | Widget | Type | Description |
 | --- | --- | --- |
@@ -51,7 +51,7 @@
 | **Name** | Textbox | The name of the associated project within the external application |
 | **Update** | Button | Update the associated project within the external application |
 
-### Test Environments panel
+**Test Environments panel**
 
 | Widget | Type | Description |
 | --- | --- | --- |
@@ -62,7 +62,7 @@
 | **Update** | Button | Update the details of the selected test environment |
 | **Archive** | Button | Archive (soft delete) the selected test environment from CoPilot |
 
-### Iterations panel
+**Iterations panel**
 
 | Widget | Type | Description |
 | --- | --- | --- |
@@ -75,7 +75,7 @@
 | **Filter Name** | Textbox | Text to filter the list of iterations |
 | **Filter** | Button | Filter the list of iterations based on **Filter Name** |
 
-### Test Scripts panel
+**Test Scripts panel**
 
 | Widget | Type | Description |
 | --- | --- | --- |
@@ -88,7 +88,7 @@
 | **Filter Name** | Textbox | Text to filter the list of test scripts |
 | **Filter** | Button | Filter the list of test scripts based on **Filter Name** |
 
-### Global Filters panel
+**Global Filters panel**
 
 | Widget | Type | Description |
 | --- | --- | --- |
@@ -98,14 +98,14 @@
 
 ![image](https://user-images.githubusercontent.com/28795922/183588691-1e7be46d-95e3-4389-bec2-db8b1a67c517.png)
 
-### Project panel
+**Project panel**
 
 | Widget | Type | Description |
 | --- | --- | --- |
 | **ID** | Textbox | The identifier of the project |
 | **Path** | Combobox | The local path to the project |
 
-### Filters panel
+**Filters panel**
 
 | Widget | Type | Description |
 | --- | --- | --- |
@@ -116,7 +116,7 @@
 | **Apply Filter** | Button | Filter the list of execution groups based on the filter criteria above |
 | **Archived** | Checkbox | If checked the list of execution groups will display only archived entries |
 
-### Execution Groups panel
+**Execution Groups panel**
 
 | Widget | Type | Description |
 | --- | --- | --- |
@@ -128,7 +128,7 @@
 | **End Date Time** | Column | The ending date and time of the last run of the execution group |
 | **Result** | Column | The test result of the last run of the execution group |
 
-### Pre-Run panel
+**Pre-Run panel**
 
 | Widget | Type | Description |
 | --- | --- | --- |
@@ -139,7 +139,7 @@
 | **Refresh** | Button | Refresh the list of execution groups |
 | **Deploy and Build Execution Group** | Button | Deploys the selected execution group to the assigned machines and builds the scripts (on those machines) for execution |
 
-### Run panel
+**Run panel**
 
 | Widget | Type | Description |
 | --- | --- | --- |
@@ -150,7 +150,7 @@
 | **Change** | Button | _Deprecated_ |
 | **Delete** | Button | _Deprecated_ |
 
-### Post-Run panel
+**Post-Run panel**
 
 | Widget | Type | Description |
 | --- | --- | --- |
@@ -160,7 +160,7 @@
 
 ![image](https://user-images.githubusercontent.com/28795922/183589122-b4d3ab34-fe7d-4a83-951d-bf985602559c.png)
 
-### Header (top) panel
+**Header (top) panel**
 
 | Widget | Type | Description |
 | --- | --- | --- |
