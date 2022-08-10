@@ -128,6 +128,17 @@
 | **End Date Time** | Column | The ending date and time of the last run of the execution group |
 | **Result** | Column | The test result of the last run of the execution group |
 
+### Pre-Run panel
+
+| Widget | Type | Description |
+| --- | --- | --- |
+| **Create** | Button | Create (add) the details of a new execution group to CoPilot |
+| **Update** | Button | Update (edit) the details of the selected execution group |
+| **Archive** | Button | Archive (soft delete) the selected execution group from CoPilot |
+| **Copy** | Button | Copy the details of the selected execution group to a new execution group |
+| **Refresh** | Button | Refresh the list of execution groups |
+| **Deploy and Build Execution Group** | Button | Deploys the execution group (enclosed test scripts) to the assigned machines and builds them on each machine |
+
 ### Create Execution Group GUI
 
 ![image](https://user-images.githubusercontent.com/28795922/183589122-b4d3ab34-fe7d-4a83-951d-bf985602559c.png)
