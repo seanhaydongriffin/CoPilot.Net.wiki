@@ -3,8 +3,8 @@
 * [Installation](Installation)
   * [MySQL](Installation#mysql)
   * [CoPilot](Installation#copilot)
-* [[Settings]]
-* [[Testing Your Database Connection]]
+* [Settings](Settings)
+* [Testing Your Database Connection](Testing Your Database Connection)
 * [[The Application Suite]]
 
 # Settings App
