@@ -5,7 +5,7 @@
   * [CoPilot](Installation#copilot)
 * [Settings](Settings)
 * [Testing Your Database Connection](testing-your-database-connection)
-* [[The Application Suite]]
+* [The Application Suite](the-application-suite)
 
 # Settings App
 
