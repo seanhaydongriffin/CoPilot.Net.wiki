@@ -6,7 +6,7 @@
 
 ![image](https://user-images.githubusercontent.com/28795922/183586692-808569d2-63bf-4ea0-801c-306b6846d685.png)
 
-### Machines panel
+**Machines panel**
 
 | Widget | Type | Description |
 | --- | --- | --- |
