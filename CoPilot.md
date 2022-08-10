@@ -137,7 +137,7 @@
 | **Archive** | Button | Archive (soft delete) the selected execution group from CoPilot |
 | **Copy** | Button | Copy the details of the selected execution group to a new execution group |
 | **Refresh** | Button | Refresh the list of execution groups |
-| **Deploy and Build Execution Group** | Button | Deploys the execution group (enclosed test scripts) to the assigned machines and builds them on each machine |
+| **Deploy and Build Execution Group** | Button | Deploys the selected execution group (enclosed test scripts) to the assigned machines and builds the scripts for execution |
 
 ### Create Execution Group GUI
 
