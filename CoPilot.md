@@ -137,6 +137,20 @@
 | **Archive** | Button | Archive (soft delete) the selected execution group from CoPilot |
 | **Copy** | Button | Copy the details of the selected execution group to a new execution group |
 | **Refresh** | Button | Refresh the list of execution groups |
+| **Deploy and Build Execution Group** | Button | Deploys the selected execution group to the assigned machines and builds the scripts (on those machines) for execution |
+
+### Run panel
+
+| Widget | Type | Description |
+| --- | --- | --- |
+| **Build Deploy and Run Execution Group** | Button | Builds the selected execution group (locally) for execution, then deploys this executable build to the assigned machines, and runs the execution group |
+| **Deploy Build and Run Execution Group** | Button | Deploys the selected execution group to the assigned machines, builds the scripts remotely (on those machines) for execution, and runs the execution group |
+
+
+| **Update** | Button | Update (edit) the details of the selected execution group |
+| **Archive** | Button | Archive (soft delete) the selected execution group from CoPilot |
+| **Copy** | Button | Copy the details of the selected execution group to a new execution group |
+| **Refresh** | Button | Refresh the list of execution groups |
 | **Deploy and Build Execution Group** | Button | Deploys the selected execution group (enclosed test scripts) to the assigned machines and builds the scripts for execution |
 
 ### Create Execution Group GUI
