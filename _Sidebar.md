@@ -1,6 +1,6 @@
 # Getting Started
 
-* [[Installation]]
+* [Installation]
   * [MySQL](Installation#mysql)
   * [CoPilot](Installation#copilot)
 * [[Settings]]
