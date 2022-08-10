@@ -98,6 +98,24 @@
 
 ![image](https://user-images.githubusercontent.com/28795922/183588691-1e7be46d-95e3-4389-bec2-db8b1a67c517.png)
 
+### Project panel
+
+| Widget | Type | Description |
+| --- | --- | --- |
+| **ID** | Textbox | The identifier of the project |
+| **Path** | Combobox | The local path to the project |
+
+### Filters panel
+
+| Widget | Type | Description |
+| --- | --- | --- |
+| **ID** | Textbox | A (full or partial) script identifier to filter the list of test scripts |
+| **Name** | Textbox | A (full or partial) script name to filter the list of test scripts |
+| **Iteration** | Textbox | A (full or partial) iteration name to filter the list of test scripts |
+| **Test Env** | Textbox | A (full or partial) test environment name to filter the list of test scripts |
+| **Apply Filter** | Button | Filter the list of test scripts based on the filter criteria above |
+| **Archived** | Checkbox | If checked the list of test scripts will display only archived entries |
+
 ### Create Execution Group GUI
 
 ![image](https://user-images.githubusercontent.com/28795922/183589122-b4d3ab34-fe7d-4a83-951d-bf985602559c.png)
