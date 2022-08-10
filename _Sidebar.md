@@ -1,17 +1,17 @@
 # Getting Started
 
 * [[Installation]]
-  * [[MySQL|Installation#mysql]]
-  * [[CoPilot|Installation#copilot]]
+  * [MySQL](Installation#mysql)
+  * [CoPilot](Installation#copilot)
 * [[Settings]]
 * [[Testing Your Database Connection]]
 * [[The Application Suite]]
 
 # Settings App
 
-* [[Getting Started|Settings#getting-started]]
-* [[User Interface|Settings#user-interface]]
-  * [[Main GUI|Settings#main-gui]]
+* [Getting Started](Settings#getting-started)
+* [User Interface](Settings#user-interface)
+  * [Main GUI](Settings#main-gui)
 
 # CoPilot App
 
@@ -23,16 +23,16 @@
 
 # Running Exe Group App
 
-* [[Getting Started|Running-Exe-Group#getting-started]]
-* [[User Interface|Running-Exe-Group#user-interface]]
-  * [[Main GUI|Running-Exe-Group#main-gui]]
+* [Getting Started](Running-Exe-Group#getting-started)
+* [User Interface](Running-Exe-Group#user-interface)
+  * [Main GUI](Running-Exe-Group#main-gui)
 
 # Adapter App
 
-* [[Getting Started|Adapter#getting-started]]
-* [[User Interface|Adapter#user-interface]]
-  * [[Main GUI|Adapter#main-gui]]
+* [Getting Started](Adapter#getting-started)
+* [User Interface](Adapter#user-interface)
+  * [Main GUI](Adapter#main-gui)
 
 # FAQ
 
-* [[TBD|FAQ]]
+* [TBD](FAQ)
