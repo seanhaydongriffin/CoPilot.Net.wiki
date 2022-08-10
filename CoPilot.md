@@ -160,6 +160,32 @@
 
 ![image](https://user-images.githubusercontent.com/28795922/183589122-b4d3ab34-fe7d-4a83-951d-bf985602559c.png)
 
+### Header (top) panel
+
+| Widget | Type | Description |
+| --- | --- | --- |
+| Project ID | Textbox | The identifier of the project |
+| Project Path / Name | Textbox | The local path of the project |
+| Exe Grp ID | Textbox | The identifier of the execution group |
+| Exe Grp Path / Name | Textbox | The name of the execution group |
+| Iteration ID | Textbox | The identifier of the iteration |
+| Iteration Path / Name | Textbox | The name of the iteration |
+| Iteration Select | Button | Select the iteration (see xxx for managing iterations) |
+| Test Env ID | Textbox | The identifier of the test environment |
+| Test Env Path / Name | Textbox | The name of the test environment |
+| Test Env Select | Button | Select the test environment (see xxx for managing iterations) |
+
+| Environment Name | Textbox | The name of the (test) environment |
+| External Project ID | Textbox | The identifier of the external (test) project |
+| External Project Name | Textbox | The name of the external (test) project |
+| External Plan ID | Textbox | The identifier of the external (test) plan |
+| External Plan Name | Textbox | The name of the external (test) plan |
+| External Exe Rec / Run ID | Textbox | The identifier of the associated execution record / (test) run in the external test mgt tool |
+| External Exe Rec / Run Name | Textbox | The name of the associated external execution record / (test) run in the external test mgt tool |
+| Auto Send Results | Checkbox | When checked will send the results of the run to the external test mgt tool based on the external fields above |
+| Auto Stop Tests | Checkbox | When checked will abort (fail) the entire run should any single script fail |
+| Device Notification | Checkbox | When checked will send a notification of the results of the run to a given device (see xxx for more details) |
+
 ### Update Execution Group GUI
 
 ![image](https://user-images.githubusercontent.com/28795922/183589427-96e593f8-af4d-48cf-b3af-bcc5016e8b3e.png)
