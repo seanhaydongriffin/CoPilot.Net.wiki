@@ -49,7 +49,6 @@
 | --- | --- | --- |
 | **ID** | Textbox | The identifier of the associated project within the external application |
 | **Name** | Textbox | The name of the associated project within the external application |
-| **Path** | Combobox | The local path to the project |
 | **Update** | Button | Update the associated project within the external application |
 
 ### Test Environments panel
