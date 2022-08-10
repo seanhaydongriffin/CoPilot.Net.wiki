@@ -109,12 +109,24 @@
 
 | Widget | Type | Description |
 | --- | --- | --- |
-| **ID** | Textbox | A (full or partial) script identifier to filter the list of test scripts |
-| **Name** | Textbox | A (full or partial) script name to filter the list of test scripts |
-| **Iteration** | Textbox | A (full or partial) iteration name to filter the list of test scripts |
-| **Test Env** | Textbox | A (full or partial) test environment name to filter the list of test scripts |
-| **Apply Filter** | Button | Filter the list of test scripts based on the filter criteria above |
-| **Archived** | Checkbox | If checked the list of test scripts will display only archived entries |
+| **ID** | Textbox | A (full or partial) execution group identifier to filter the list of execution groups |
+| **Name** | Textbox | A (full or partial) execution group name to filter the list of execution groups |
+| **Iteration** | Textbox | A (full or partial) iteration name to filter the list of execution groups |
+| **Test Env** | Textbox | A (full or partial) test environment name to filter the list of execution groups |
+| **Apply Filter** | Button | Filter the list of execution groups based on the filter criteria above |
+| **Archived** | Checkbox | If checked the list of execution groups will display only archived entries |
+
+### Execution Groups panel
+
+| Widget | Type | Description |
+| --- | --- | --- |
+| **ID** | Column | The identifier of the execution group |
+| **Name** | Column | The name of the execution group |
+| **Iteration** | Column | The iteration assigned to the execution group |
+| **Test Env** | Column | The test environment assigned to the execution group |
+| **Start Date Time** | Column | The starting date and time of the last run of the execution group |
+| **End Date Time** | Column | The ending date and time of the last run of the execution group |
+| **Result** | Column | The test result of the last run of the execution group |
 
 ### Create Execution Group GUI
 
