@@ -4,18 +4,9 @@ CoPilot.Net is a suite of test execution tools for the Windows desktop.
 
 CoPilot provides sophisticated test execution features often lacking in other commercial test automation tools.
 
-In the same way a First Officer (Co-Pilot) assists the Pilot of an aircraft in their duties, CoPilot.Net is designed to compliment existing test solutions to perform their duties 
+In the same way a First Officer (Co-Pilot) "assists" a Pilot in control of an aircraft, CoPilot.Net is designed to compliment, assist or even replace existing test solutions in executing and reporting on automated tests. 
 
-
-
-
-In the same way a Co-Pilot in aviation assists the pilot during flights, "CoPilot.Net" assists
-
-The name "CoPilot" is a reference to the crew member of an aircraft who is second-in-command.
-
-"CoPilot.Net" works in a similar way to 
-
-It supports:
+Its vast support includes:
 
 * Multiple operating systems (Windows / Mac / Linux / iOS / Android)
 * Multiple test domains (Web / WinUI / Mainframe / HTTP / PDF)
