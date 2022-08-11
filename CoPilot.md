@@ -246,14 +246,14 @@
 
 | Widget &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Type | Description |
 | :--- | :--- | :--- |
-| Add | Button | Add a script to the execution group |
-| Remove | Button | Remove the selected script(s) from the execution group |
-| Script Log | Button | Open the log(s) for the selected script(s) |
-| Video Log | Button | _Deprecated_ |
-| Video Log Download | Button | Download the video log for the selected script(s) |
-| RDP Video Log Upload | Button | Upload the video log via current RDP connection (with local R drive device) |
-| Archive Logs | Button | Archive (download) the logs for the selected script(s) from CoPilot |
-| Send Results | Button | Send the latest results of the selected script(s) to the External Test Mgt Tool |
+| **Add** | Button | Add a script to the execution group |
+| **Remove** | Button | Remove the selected script(s) from the execution group |
+| **Script Log** | Button | Open the log(s) for the selected script(s) |
+| **Video Log** | Button | _Deprecated_ |
+| **Video Log Download** | Button | Download the video log for the selected script(s) |
+| **RDP Video Log Upload** | Button | Upload the video log via current RDP connection (with local R drive device) |
+| **Archive Logs** | Button | Archive (download) the logs for the selected script(s) from CoPilot |
+| **Send Results** | Button | Send the latest results of the selected script(s) to the External Test Mgt Tool |
 
 ### Update Execution Group GUI
 
