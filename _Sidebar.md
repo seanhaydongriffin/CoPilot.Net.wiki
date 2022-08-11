@@ -45,7 +45,7 @@
 
 # Test Management Integration
 
-* [TestRail](TestRail)
+* [TestRail Integration](TestRail-Integration)
 
 # FAQ
 
