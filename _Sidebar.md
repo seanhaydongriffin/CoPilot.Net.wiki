@@ -44,10 +44,15 @@
 # CI/CD Integration
 
 * [TeamCity Integration](TeamCity-Integration)
+* [Jenkins Integration](Jenkins-Integration)
 
 # Test Management Integration
 
 * [TestRail Integration](TestRail-Integration)
+* [QMetry Integration](QMetry-Integration)
+* [TestComplete Integration](TestComplete-Integration)
+* [Zephyr Integration](Zephyr-Integration)
+* [Xray Integration](Xray-Integration)
 
 # FAQ
 
