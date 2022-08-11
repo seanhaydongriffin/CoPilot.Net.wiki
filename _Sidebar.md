@@ -59,6 +59,7 @@
 # Device Notification Integration
 
 * [MS Teams Integration](MS-Teams-Integration)
+* [Prowl Integration](Prowl-Integration)
 
 # FAQ
 
