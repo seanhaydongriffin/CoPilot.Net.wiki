@@ -164,26 +164,26 @@
 
 | Widget &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Type | Description |
 | :--- | :--- | :--- |
-| Project ID | Textbox | The identifier of the project |
-| Project Path / Name | Textbox | The local path of the project |
-| Exe Grp ID | Textbox | The identifier of the execution group |
-| Exe Grp Path / Name | Textbox | The name of the execution group |
-| Iteration ID | Textbox | The identifier of the iteration |
-| Iteration Path / Name | Textbox | The name of the iteration |
-| Iteration Select | Button | Select the iteration (see xxx for managing iterations) |
-| Test Env ID | Textbox | The identifier of the test environment |
-| Test Env Path / Name | Textbox | The name of the test environment |
-| Test Env Select | Button | Select the test environment (see xxx for managing iterations) |
-| Auto Stop Tests | Checkbox | If checked then the execution group overall will abort (fail) should any script fail during the run |
-| Auto Archive Script Logs | Checkbox | If checked then script logs will be automatically archived offline (to local disk) |
-| External Project ID | Textbox | The identifier of the associated (test) project in the external test mgt tool |
-| External Project Path / Name | Textbox | The name of the associated (test) project in the external test mgt tool |
-| External Plan ID | Textbox | The identifier of the associated (test) plan in the external test mgt tool |
-| External Plan Path / Name | Textbox | The name of the associated (test) plan in the external test mgt tool |
-| External Exe Rec / Run ID | Textbox | The identifier of the associated execution record / (test) run in the external test mgt tool |
-| External Exe Rec / Run Path / Name | Textbox | The name of the associated external execution record / (test) run in the external test mgt tool |
-| Auto Send Results | Checkbox | If checked then the execution group will send the results of the tests to the external test mgt tool |
-| Device Notifications | Checkbox | If checked then test result notifications will be sent a pre-configured device |
+| **Project ID** | Textbox | The identifier of the project |
+| **Project Path / Name** | Textbox | The local path of the project |
+| **Exe Grp ID** | Textbox | The identifier of the execution group |
+| **Exe Grp Path / Name** | Textbox | The name of the execution group |
+| **Iteration ID** | Textbox | The identifier of the iteration |
+| **Iteration Path / Name** | Textbox | The name of the iteration |
+| **Iteration Select** | Button | Select the iteration (see xxx for managing iterations) |
+| **Test Env ID** | Textbox | The identifier of the test environment |
+| **Test Env Path / Name** | Textbox | The name of the test environment |
+| **Test Env Select** | Button | Select the test environment (see xxx for managing iterations) |
+| **Auto Stop Tests** | Checkbox | If checked then the execution group overall will abort (fail) should any script fail during the run |
+| **Auto Archive Script Logs** | Checkbox | If checked then script logs will be automatically archived offline (to local disk) |
+| **External Project ID | Textbox** | The identifier of the associated (test) project in the external test mgt tool |
+| **External Project Path / Name** | Textbox | The name of the associated (test) project in the external test mgt tool |
+| **External Plan ID | Textbox** | The identifier of the associated (test) plan in the external test mgt tool |
+| **External Plan Path / Name** | Textbox | The name of the associated (test) plan in the external test mgt tool |
+| **External Exe Rec / Run ID** | Textbox | The identifier of the associated execution record / (test) run in the external test mgt tool |
+| **External Exe Rec / Run Path / Name** | Textbox | The name of the associated external execution record / (test) run in the external test mgt tool |
+| **Auto Send Results** | Checkbox | If checked then the execution group will send the results of the tests to the external test mgt tool |
+| **Device Notifications** | Checkbox | If checked then test result notifications will be sent a pre-configured device |
 
 **Scripts panel**
 
