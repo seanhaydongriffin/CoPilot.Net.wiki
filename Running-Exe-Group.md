@@ -9,7 +9,7 @@
 ### Header (top) panel
 
 | Widget | Type | Description |
-| --- | --- | --- |
+| :--- | :--- | :--- |
 | **Project ID** | Textbox | The identifier of the project |
 | **Project Schema** | Textbox | The name of the schema for the project |
 | **Exe Group ID** | Textbox | The identifier of the execution group |
