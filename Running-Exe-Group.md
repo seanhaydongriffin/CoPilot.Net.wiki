@@ -8,7 +8,7 @@
 
 ### Header (top) panel
 
-| Widget | Type | Description |
+| Widget &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Type | Description |
 | :--- | :--- | :--- |
 | **Project ID** | Textbox | The identifier of the project |
 | **Project Schema** | Textbox | The name of the schema for the project |
@@ -28,7 +28,7 @@
 
 ### Scripts panel
 
-| Widget | Type | Description |
+| Widget &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Type | Description |
 | :--- | :--- | :--- |
 | **ID** | Column | The identifier of the script within the execution group |
 | **Host Name** | Column | The name of the host assigned to run the script |
@@ -42,14 +42,14 @@
 
 ### Overall panel
 
-| Widget | Type | Description |
+| Widget &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Type | Description |
 | :--- | :--- | :--- |
 | **Status** | Textbox | The current status of the run overall |
 | **Progress** | Progress Bar | The percentage of the run completed so far |
 
 ### Script State panel
 
-| Widget | Type | Description |
+| Widget &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Type | Description |
 | :--- | :--- | :--- |
 | **Not Run** | Button | Change the state of the selected script(s) to Not Run |
 | **Passed** | Button | Change the state of the selected script(s) to Passed |
