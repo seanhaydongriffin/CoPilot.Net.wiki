@@ -2,4 +2,4 @@ If you use CoPilot.Net, feel free to add your organization or project to the lis
 
 ## Organizations Using Premake
 
-* [Janison](www.janison.com/)
+* [Janison](https://www.janison.com/)
