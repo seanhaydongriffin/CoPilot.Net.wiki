@@ -13,6 +13,7 @@ Its vast support includes:
 * Multiple browsers (Chrome / Firefox / Edge / Internet Explorer)
 * Multiple languages (Java / C#)
 * Multiple automation tools / frameworks (RFT / Selenium)
+* Multiple test management tools integration (RQM / TestRail)
 * Distributed test runs (across any number of network hosts and master-slave configurations)
 * High scalability (run multiple concurrent CoPilot instances with central reporting)
 * Dynamic decentralised test data sharing (share data over multiple configurations in realtime)
