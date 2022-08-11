@@ -182,6 +182,78 @@
 | External Plan Path / Name | Textbox | The name of the associated (test) plan in the external test mgt tool |
 | External Exe Rec / Run ID | Textbox | The identifier of the associated execution record / (test) run in the external test mgt tool |
 | External Exe Rec / Run Path / Name | Textbox | The name of the associated external execution record / (test) run in the external test mgt tool |
+| Auto Send Results | Checkbox | If checked then the execution group will send the results of the tests to the external test mgt tool |
+| Device Notifications | Checkbox | If checked then test result notifications will be sent a pre-configured device |
+
+**Scripts panel**
+
+| Widget | Type | Description |
+| --- | --- | --- |
+| **ID** | Column | The identifier of the test script within the execution group |
+| **Host Name** | Column | The name of the host assigned to run the test script |
+| **Script ID** | Column | The identifier of the test script |
+| **Script Name** | Column | The name of the test script |
+| **Sel** | Column | The selector for running the test script |
+| **Pre Run Delay** | Column | An optional delay (in mm:ss) prior to running the script |
+| **State** | Column | The current state of the script in this run - ie. Not Run / In Progress / Failed / Passed |
+| **Excl** | Column | Indicates if the script if excluded from the run |
+| **Date** | Column | The date associated with the state of the script in this run |
+| **EM Comment** | Column | _Deprecated_ |
+| **Shared Folder 1** | Column | The UNC path assigned to the shared data folder during the run of this script |
+| **Elev** | Column | Indicates if the script is run with elevated user access |
+
+**Host Name panel**
+
+| Widget | Type | Description |
+| --- | --- | --- |
+| **Host Name** | Combobox | Select the name of the host (machine) to assign to the selected scripts in the Scripts panel (above) |
+
+**Selectors panel**
+
+| Widget | Type | Description |
+| --- | --- | --- |
+| **Selector** | Combobox | Select the selector to assign to the selected scripts in the Scripts panel (above) |
+| **CPU %** | Textbox | Assign the maximum (throttled) CPU the selected scripts can utilise when run |
+| **Pre Run Delay** | Textbox | An optional pre run delay (in mm:ss) to assign to the selected scripts in the Scripts panel (above) |
+| **Delete** | Button | Remove the existing pre run delay on the selected scripts in the Scripts panel (above) |
+
+**Exclude panel**
+
+| Widget | Type | Description |
+| --- | --- | --- |
+| **Exclude** | Button | Toggle the selected scripts to be excluded / included in the run |
+
+**EM Comment**
+
+| Widget | Type | Description |
+| --- | --- | --- |
+| **Edit** | Button | _Deprecated_ |
+
+**Shared Folder 1**
+
+| Widget | Type | Description |
+| --- | --- | --- |
+| **Shared Folder 1** | Textbox | The UNC path of the shared folder to allocate to the selected scripts in the Scripts panel (above) |
+| **Delete** | Button | Remove the shared folder from the selected scripts in the Scripts panel (above) |
+
+**Elevate panel**
+
+| Widget | Type | Description |
+| --- | --- | --- |
+| **Elevate** | Button | Toggle the selected script(s) to be elevated / not elevated in the run |
+
+**Footer (bottom) panel**
+
+| Widget | Type | Description |
+| --- | --- | --- |
+| Add | Button | Add a script to the execution group |
+| Remove | Button | Remove the selected script(s) from the execution group |
+| Script Log | Button | Open the log(s) for the selected script(s) |
+| Video Log | Button | _Deprecated_ |
+| Video Log Download | Button | Download the video log for the selected script(s) |
+| RDP Video Log Upload | Button | Upload the video log via current RDP connection (with local R drive device) |
+| Archive Logs | Button | Archive (download) the logs for the selected script(s) from CoPilot |
+| Send Results | Button | Send the latest results of the selected script(s) to the External Test Mgt Tool |
 
 ### Update Execution Group GUI
 
