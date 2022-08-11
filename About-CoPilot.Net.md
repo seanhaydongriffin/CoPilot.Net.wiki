@@ -6,4 +6,4 @@ It supports:
 * Multiple test domains (Web / WinUI / Mainframe / HTTP / PDF)
 * Multiple languages (Java / C#)
 * Multiple automation tools / frameworks (RFT / Selenium)
-* Distributed test runs (across network hosts in master-slave configurations)
+* Distributed test runs (across any number of network hosts and master-slave configurations)
