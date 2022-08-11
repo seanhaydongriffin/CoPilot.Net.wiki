@@ -1,1 +1,1 @@
-TBD
+CoPilot.Net is a suite of test execution tools.
