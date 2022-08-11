@@ -2,7 +2,7 @@ CoPilot.Net is a suite of test execution tools for the Windows desktop.
 
 ### So, why CoPilot.Net?
 
-Software testing products often lack the features required to adequately automate the increased complexity of modern day test scenarios in Quality Assurance.
+Software testing products often lack the features required to adequately automate the growing complexity of modern day test scenarios in Quality Assurance.
 
 CoPilot was designed to address this issue.
 
