@@ -43,6 +43,8 @@
 
 # CI/CD Integration
 
+* [TeamCity Integration](TeamCity-Integration)
+
 # Test Management Integration
 
 * [TestRail Integration](TestRail-Integration)
