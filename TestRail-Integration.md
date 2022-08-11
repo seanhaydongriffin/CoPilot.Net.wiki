@@ -1,4 +1,6 @@
-## TestRail Setup for Agile Testing
+## Prerequisite - Setting up TestRail 
+
+The following is a brief definition of setting up TestRail for Agile Testing.
 
 ### Milestones (ala FY Quarters)
 
@@ -20,6 +22,6 @@
 
 ![image](https://user-images.githubusercontent.com/28795922/184149963-46273fad-bfb5-4f5a-9e8f-e7636e3fe0d0.png)
 
-## TestRail Integration
+## Integrating TestRail with CoPilot
 
 
