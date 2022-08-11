@@ -25,6 +25,7 @@
   * [Main GUI](CoPilot#main-gui)
   * [Manage Test Artifacts GUI](CoPilot#manage-test-artifacts-gui)
   * [Manage Execution Groups GUI](CoPilot#manage-execution-groups-gui)
+    * [Create Execution Group GUI](CoPilot#create-execution-group-gui)
 
 # Running Exe Group App
 
