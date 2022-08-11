@@ -1,4 +1,4 @@
-## TestRail Setup
+## TestRail Setup for Agile Testing
 
 ### Milestones (ie. FY Quarters)
 
@@ -19,5 +19,7 @@
 ### Tests (ie. within a Test Run)
 
 ![image](https://user-images.githubusercontent.com/28795922/184149963-46273fad-bfb5-4f5a-9e8f-e7636e3fe0d0.png)
+
+## TestRail Integration
 
 
