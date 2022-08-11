@@ -41,6 +41,8 @@
 * [User Interface](Adapter#user-interface)
   * [Main GUI](Adapter#main-gui)
 
+# Scheduler Integration
+
 # CI/CD Integration
 
 * [TeamCity Integration](TeamCity-Integration)
