@@ -2,12 +2,12 @@
 
 ### Scheduled Execution
 
-Execution Groups are triggered automatically by a scheduler through the command-line interface (CLI).
+Execution Groups are triggered automatically by a scheduled task using the command-line interface (CLI).
 
 ### Continuous (DevOPS) Execution
 
-Execution Groups are triggered automatically by a CI/CD tool (ie. TeamCity) through the command-line interface (CLI).
+Execution Groups are triggered automatically by a CI/CD tool (ie. TeamCity) using the command-line interface (CLI).
 
 ### On Demand (Adhoc)
 
-Execution Groups are triggered manually at any time (on demand) via CoPilot GUI.
+Execution Groups are triggered manually at any time (on demand) using the CoPilot GUI.
