@@ -1,7 +1,9 @@
 CoPilot.Net is a suite of test execution tools for the Windows desktop.
 
-It features:
+It supports:
 
-* Multiple OS support (Windows / Mac / Linux / iOS / Android)
-* Multiple test domain support (Web / WinUI / Mainframe / HTTP / PDF)
+* Multiple operating systems (Windows / Mac / Linux / iOS / Android)
+* Multiple test domains (Web / WinUI / Mainframe / HTTP / PDF)
+* Multiple languages (Java / C#)
+* Multiple automation tools / frameworks (RFT / Selenium)
 * Distributed test runs (across network hosts in master-slave configurations)
