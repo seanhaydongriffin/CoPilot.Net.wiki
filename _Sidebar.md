@@ -9,8 +9,8 @@
   * [MySQL](Installation#mysql)
   * [CoPilot](Installation#copilot)
 * [Settings](Settings)
-* [Testing Your Database Connection](testing-your-database-connection)
-* [The CoPilot Suite](the-copilot-suite)
+* [Testing Your Database Connection](Testing-Your-Database-Connection)
+* [The CoPilot Suite](The-CoPilot-Suite)
 
 # Settings App
 
