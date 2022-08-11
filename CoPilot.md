@@ -8,8 +8,8 @@
 
 **Machines panel**
 
-| Widget | Type | Description |
-| --- | --- | --- |
+| Widget &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Type | Description |
+| :--- | :--- | :--- |
 | **ID** | Column | The identifier of the host machine |
 | **First Name** | Column | The label / nickname of the host machine |
 | **Host Type** | Column | The type of host |
@@ -37,24 +37,24 @@
 
 **Project panel**
 
-| Widget | Type | Description |
-| --- | --- | --- |
+| Widget &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Type | Description |
+| :--- | :--- | :--- |
 | **ID** | Textbox | The identifier of the project |
 | **Path** | Combobox | The local path to the project |
 | **Ext App** | Textbox | The name of the external application associated with CoPilot |
 
 **External Project panel**
 
-| Widget | Type | Description |
-| --- | --- | --- |
+| Widget &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Type | Description |
+| :--- | :--- | :--- |
 | **ID** | Textbox | The identifier of the associated project within the external application |
 | **Name** | Textbox | The name of the associated project within the external application |
 | **Update** | Button | Update the associated project within the external application |
 
 **Test Environments panel**
 
-| Widget | Type | Description |
-| --- | --- | --- |
+| Widget &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Type | Description |
+| :--- | :--- | :--- |
 | **ID** | Column | The identifier of the test environment |
 | **Name** | Column | The name of the test environment |
 | **Description** | Column | A description for the test environment |
@@ -64,8 +64,8 @@
 
 **Iterations panel**
 
-| Widget | Type | Description |
-| --- | --- | --- |
+| Widget &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Type | Description |
+| :--- | :--- | :--- |
 | **ID** | Column | The identifier of the iteration |
 | **Name** | Column | The name of the iteration |
 | **Description** | Column | A description for the iteration |
@@ -77,8 +77,8 @@
 
 **Test Scripts panel**
 
-| Widget | Type | Description |
-| --- | --- | --- |
+| Widget &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Type | Description |
+| :--- | :--- | :--- |
 | **ID** | Column | The identifier of the test script |
 | **Name** | Column | The name of the test script |
 | **Description** | Column | A description for the test script |
@@ -90,8 +90,8 @@
 
 **Global Filters panel**
 
-| Widget | Type | Description |
-| --- | --- | --- |
+| Widget &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Type | Description |
+| :--- | :--- | :--- |
 | **Archived** | Checkbox | If checked all panels (Test Environment, Iterations, Test Scripts) will display only archived entries |
 
 ## Manage Execution Groups GUI
@@ -100,15 +100,15 @@
 
 **Project panel**
 
-| Widget | Type | Description |
-| --- | --- | --- |
+| Widget &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Type | Description |
+| :--- | :--- | :--- |
 | **ID** | Textbox | The identifier of the project |
 | **Path** | Combobox | The local path to the project |
 
 **Filters panel**
 
-| Widget | Type | Description |
-| --- | --- | --- |
+| Widget &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Type | Description |
+| :--- | :--- | :--- |
 | **ID** | Textbox | A (full or partial) execution group identifier to filter the list of execution groups |
 | **Name** | Textbox | A (full or partial) execution group name to filter the list of execution groups |
 | **Iteration** | Textbox | A (full or partial) iteration name to filter the list of execution groups |
@@ -118,8 +118,8 @@
 
 **Execution Groups panel**
 
-| Widget | Type | Description |
-| --- | --- | --- |
+| Widget &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Type | Description |
+| :--- | :--- | :--- |
 | **ID** | Column | The identifier of the execution group |
 | **Name** | Column | The name of the execution group |
 | **Iteration** | Column | The iteration assigned to the execution group |
@@ -130,8 +130,8 @@
 
 **Pre-Run panel**
 
-| Widget | Type | Description |
-| --- | --- | --- |
+| Widget &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Type | Description |
+| :--- | :--- | :--- |
 | **Create** | Button | Create (add) the details of a new execution group to CoPilot |
 | **Update** | Button | Update (edit) the details of the selected execution group |
 | **Archive** | Button | Archive (soft delete) the selected execution group from CoPilot |
@@ -141,8 +141,8 @@
 
 **Run panel**
 
-| Widget | Type | Description |
-| --- | --- | --- |
+| Widget &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Type | Description |
+| :--- | :--- | :--- |
 | **Build Deploy and Run Execution Group** | Button | Builds the selected execution group (locally) for execution, then deploys this executable build to the assigned machines, and runs the execution group |
 | **Deploy Build and Run Execution Group** | Button | Deploys the selected execution group to the assigned machines, builds the scripts remotely (on those machines) for execution, and runs the execution group |
 | **Run Execution Group** | Button | Runs the execution group (assumes the scripts are already built on each machine in the execution group) |
@@ -152,8 +152,8 @@
 
 **Post-Run panel**
 
-| Widget | Type | Description |
-| --- | --- | --- |
+| Widget &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Type | Description |
+| :--- | :--- | :--- |
 | **Upload Results** | Button | Sends the last result for the selected execution group to the external test mgt tool |
 
 ### Create Execution Group GUI
@@ -162,8 +162,8 @@
 
 **Header (top) panel**
 
-| Widget | Type | Description |
-| --- | --- | --- |
+| Widget &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Type | Description |
+| :--- | :--- | :--- |
 | Project ID | Textbox | The identifier of the project |
 | Project Path / Name | Textbox | The local path of the project |
 | Exe Grp ID | Textbox | The identifier of the execution group |
@@ -187,8 +187,8 @@
 
 **Scripts panel**
 
-| Widget | Type | Description |
-| --- | --- | --- |
+| Widget &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Type | Description |
+| :--- | :--- | :--- |
 | **ID** | Column | The identifier of the test script within the execution group |
 | **Host Name** | Column | The name of the host assigned to run the test script |
 | **Script ID** | Column | The identifier of the test script |
@@ -204,14 +204,14 @@
 
 **Host Name panel**
 
-| Widget | Type | Description |
-| --- | --- | --- |
+| Widget &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Type | Description |
+| :--- | :--- | :--- |
 | **Host Name** | Combobox | Select the name of the host (machine) to assign to the selected scripts in the Scripts panel (above) |
 
 **Selectors panel**
 
-| Widget | Type | Description |
-| --- | --- | --- |
+| Widget &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Type | Description |
+| :--- | :--- | :--- |
 | **Selector** | Combobox | Select the selector to assign to the selected scripts in the Scripts panel (above) |
 | **CPU %** | Textbox | Assign the maximum (throttled) CPU the selected scripts can utilise when run |
 | **Pre Run Delay** | Textbox | An optional pre run delay (in mm:ss) to assign to the selected scripts in the Scripts panel (above) |
@@ -219,33 +219,33 @@
 
 **Exclude panel**
 
-| Widget | Type | Description |
-| --- | --- | --- |
+| Widget &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Type | Description |
+| :--- | :--- | :--- |
 | **Exclude** | Button | Toggle the selected scripts to be excluded / included in the run |
 
 **EM Comment**
 
-| Widget | Type | Description |
-| --- | --- | --- |
+| Widget &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Type | Description |
+| :--- | :--- | :--- |
 | **Edit** | Button | _Deprecated_ |
 
 **Shared Folder 1**
 
-| Widget | Type | Description |
-| --- | --- | --- |
+| Widget &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Type | Description |
+| :--- | :--- | :--- |
 | **Shared Folder 1** | Textbox | The UNC path of the shared folder to allocate to the selected scripts in the Scripts panel (above) |
 | **Delete** | Button | Remove the shared folder from the selected scripts in the Scripts panel (above) |
 
 **Elevate panel**
 
-| Widget | Type | Description |
-| --- | --- | --- |
+| Widget &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Type | Description |
+| :--- | :--- | :--- |
 | **Elevate** | Button | Toggle the selected script(s) to be elevated / not elevated in the run |
 
 **Footer (bottom) panel**
 
-| Widget | Type | Description |
-| --- | --- | --- |
+| Widget &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Type | Description |
+| :--- | :--- | :--- |
 | Add | Button | Add a script to the execution group |
 | Remove | Button | Remove the selected script(s) from the execution group |
 | Script Log | Button | Open the log(s) for the selected script(s) |
