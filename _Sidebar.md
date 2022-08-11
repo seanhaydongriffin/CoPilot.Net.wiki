@@ -1,3 +1,8 @@
+# Intro
+
+* [About CoPilot](about-copilot)
+* [Who uses CoPilot](who-uses-copilot)
+
 # Getting Started
 
 * [Installation](Installation)
