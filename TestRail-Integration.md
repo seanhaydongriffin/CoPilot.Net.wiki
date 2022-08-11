@@ -16,7 +16,7 @@
 
 ![image](https://user-images.githubusercontent.com/28795922/184149582-4f8e6a89-f890-4964-8afd-ed26d988a322.png)
 
-### Test Run (ie. Tests)
+### Tests (ie. within a Test Run)
 
 ![image](https://user-images.githubusercontent.com/28795922/184149963-46273fad-bfb5-4f5a-9e8f-e7636e3fe0d0.png)
 
