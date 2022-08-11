@@ -56,6 +56,10 @@
 * [Zephyr Integration](Zephyr-Integration)
 * [Xray Integration](Xray-Integration)
 
+# Device Notification Integration
+
+* [MS Teams Integration](MS-Teams-Integration)
+
 # FAQ
 
 * [TBD](FAQ)
