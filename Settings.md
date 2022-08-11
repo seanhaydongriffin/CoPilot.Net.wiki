@@ -20,7 +20,7 @@ Close the Settings app to save your changes (above).
 
 ### Database panel
 
-| Widget &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Type | Description |
+| Widget &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Type | Description |
 | :--- | :--- | :--- |
 | **Hostname** | Textbox | The name of the computer (server) hosting the CoPilot database |
 | **Username** | Textbox | The name of the user (DB admin) to connect to the CoPilot database |
@@ -38,7 +38,7 @@ _Deprecated. Superseded by other products on the market (see xxx)._
 
 See xxx for more details on deployments (and the relationship to the source control product).
 
-| Widget | Type | Description |
+| Widget &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Type | Description |
 | :--- | :--- | :--- |
 | **Username** | Textbox | The name of the user to connect to the source control product |
 | **Password** | Textbox | The password of the user to connect to the source control product |
@@ -50,13 +50,13 @@ See xxx for more details on deployments (and the relationship to the source cont
 
 See xxx for more details on device notifications.
 
-| Widget | Type | Description |
+| Widget &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Type | Description |
 | :--- | :--- | :--- |
 | **Prowl API key** | Textbox | The API key connect to Prowl |
 
 ### RFT panel
 
-| Widget | Type | Description |
+| Widget &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Type | Description |
 | :--- | :--- | :--- |
 | **App Path** | Textbox | The path to the RFT application used by CoPilot |
 | **JRE Path** | Textbox | The path to the JRE (Java Runtime Environment) for RFT |
@@ -64,7 +64,7 @@ See xxx for more details on device notifications.
 
 ### Selenium panel
 
-| Widget | Type | Description |
+| Widget &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Type | Description |
 | :--- | :--- | :--- |
 | **App Path** | Textbox | The path to the Selenium tools used by CoPilot |
 | **JRE Path** | Textbox | The path to the JRE (Java Runtime Environment) for Selenium |
