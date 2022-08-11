@@ -10,48 +10,48 @@
 
 | Widget | Type | Description |
 | --- | --- | --- |
-| Project ID | Textbox | The identifier of the project |
-| Project Schema | Textbox | The name of the schema for the project |
-| Exe Group ID | Textbox | The identifier of the execution group |
-| Exe Group Name | Textbox | The name of the execution group |
-| Iteration Name | Textbox | The name of the iteration |
-| Environment Name | Textbox | The name of the (test) environment |
-| External Project ID | Textbox | The identifier of the external (test) project |
-| External Project Name | Textbox | The name of the external (test) project |
-| External Plan ID | Textbox | The identifier of the external (test) plan |
-| External Plan Name | Textbox | The name of the external (test) plan |
-| External Exe Rec / Run ID | Textbox | The identifier of the associated execution record / (test) run in the external test mgt tool |
-| External Exe Rec / Run Name | Textbox | The name of the associated external execution record / (test) run in the external test mgt tool |
-| Auto Send Results | Checkbox | When checked will send the results of the run to the external test mgt tool based on the external fields above |
-| Auto Stop Tests | Checkbox | When checked will abort (fail) the entire run should any single script fail |
-| Device Notification | Checkbox | When checked will send a notification of the results of the run to a given device (see xxx for more details) |
+| **Project ID** | Textbox | The identifier of the project |
+| **Project Schema** | Textbox | The name of the schema for the project |
+| **Exe Group ID** | Textbox | The identifier of the execution group |
+| **Exe Group Name** | Textbox | The name of the execution group |
+| **Iteration Name** | Textbox | The name of the iteration |
+| **Environment Name** | Textbox | The name of the (test) environment |
+| **External Project ID** | Textbox | The identifier of the external (test) project |
+| **External Project Name** | Textbox | The name of the external (test) project |
+| **External Plan ID** | Textbox | The identifier of the external (test) plan |
+| **External Plan Name** | Textbox | The name of the external (test) plan |
+| **External Exe Rec / Run ID** | Textbox | The identifier of the associated execution record / (test) run in the external test mgt tool |
+| **External Exe Rec / Run Name** | Textbox | The name of the associated external execution record / (test) run in the external test mgt tool |
+| **Auto Send Results** | Checkbox | When checked will send the results of the run to the external test mgt tool based on the external fields above |
+| **Auto Stop Tests** | Checkbox | When checked will abort (fail) the entire run should any single script fail |
+| **Device Notification** | Checkbox | When checked will send a notification of the results of the run to a given device (see xxx for more details) |
 
 ### Scripts panel
 
 | Widget | Type | Description |
 | --- | --- | --- |
-| ID | Column | The identifier of the script within the execution group |
-| Host Name | Column | The name of the host assigned to run the script |
-| Script ID | Column | The identifier of the script |
-| Script Name | Column | The full (qualified) name of the script |
-| Sel | Column | the selector |
-| Pre Run Delay | Column | an optional delay (in mm:ss) prior to running the script |
-| State | Column | The current state of the script in this run - ie. Not Run / In Progress / Failed / Passed |
-| Excl | Column | Indicates if the script if excluded from the run |
-| Date | Column | The date associated with the state of the script in this run |
+| **ID** | Column | The identifier of the script within the execution group |
+| **Host Name** | Column | The name of the host assigned to run the script |
+| **Script ID** | Column | The identifier of the script |
+| **Script Name** | Column | The full (qualified) name of the script |
+| **Sel** | Column | the selector |
+| **Pre Run Delay** | Column | an optional delay (in mm:ss) prior to running the script |
+| **State** | Column | The current state of the script in this run - ie. Not Run / In Progress / Failed / Passed |
+| **Excl** | Column | Indicates if the script if excluded from the run |
+| **Date** | Column | The date associated with the state of the script in this run |
 
 ### Overall panel
 
 | Widget | Type | Description |
 | --- | --- | --- |
-| Status | Textbox | The current status of the run overall |
-| Progress | Progress Bar | The percentage of the run completed so far |
+| **Status** | Textbox | The current status of the run overall |
+| **Progress** | Progress Bar | The percentage of the run completed so far |
 
 ### Script State panel
 
 | Widget | Type | Description |
 | --- | --- | --- |
-| Not Run | Button | Change the state of the selected script(s) to Not Run |
-| Passed | Button | Change the state of the selected script(s) to Passed |
-| Failed | Button | Change the state of the selected script(s) to Failed |
-| Excluded | Button | Change the state of the selected script(s) to Excluded |
+| **Not Run** | Button | Change the state of the selected script(s) to Not Run |
+| **Passed** | Button | Change the state of the selected script(s) to Passed |
+| **Failed** | Button | Change the state of the selected script(s) to Failed |
+| **Excluded** | Button | Change the state of the selected script(s) to Excluded |
