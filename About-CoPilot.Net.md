@@ -15,11 +15,11 @@ The core product provides the following support:
 * Multiple browsers (Chrome / Firefox / Edge / Internet Explorer)
 * Multiple languages (Java / C#)
 * Multiple automation tools / frameworks (RFT / Selenium)
-* Multiple test management tools integration (RQM / TestRail)
+* CI/CD integration (via a CLI interface)
+* Multiple test management tools integration (via third party API interfaces)
 * Distributed test runs (across any number of network hosts and master-slave configurations)
 * High scalability (run multiple concurrent CoPilot instances with central reporting)
 * Dynamic decentralised test data sharing (share data over multiple configurations in realtime)
-* CI/CD integration
 
 Copilot also includes several more features that make it a lightweight alternative to a bigger commercial toolset.  These include:
 
