@@ -6,13 +6,6 @@ CoPilot provides sophisticated test execution features often lacking in other co
 
 In the same way a First Officer (Co-Pilot) "assists" a Pilot in control of an aircraft, CoPilot.Net is designed to compliment and assist QA professionals in the successful rollout of test automation solutions by providing much needed features often lacking in modern test management tools.
 
-
-existing enterprise test management
-
-
-
-or even replace existing test solutions in executing and reporting on automated tests. 
-
 The core product provides the following support:
 
 * Multiple operating systems (Windows / Mac / Linux / iOS / Android)
@@ -26,3 +19,9 @@ The core product provides the following support:
 * Dynamic decentralised test data sharing (share data over multiple configurations in realtime)
 * CI/CD integration
 
+For organisations needing more, Copilot also includes basic test management facilities to 
+
+
+also delivers features equivalent to those provided in other commercial tools
+
+CoPilot also provides entry level 
