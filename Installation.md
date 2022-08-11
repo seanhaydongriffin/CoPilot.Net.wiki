@@ -12,7 +12,7 @@ Note that at this time CoPilot is only supporting MySQL Server v5.7.
 
 Accept the license terms, select the **Developer Default** Setup Type, continue to install with the **Execute** and **Next** buttons.
 
-In **Type and Networking** select a **Config Type** of **Server Computer**, and leave all other settings as default. Click **Next**. In **Accounts and Roles** specify a root password (that won't be forgotten and used by admins of this server). Add one User Account, as a **DB Admin**, to become the administrator of the server. For example, someone's T number in the team. **_Don't use a generic Spark user like NPAUTO01 (we'll use that later as a regular user)_**. For example:
+In **Type and Networking** select a **Config Type** of **Server Computer**, and leave all other settings as default. Click **Next**. In **Accounts and Roles** specify a root password (that won't be forgotten and used by admins of this server). Add one User Account, as a **DB Admin**, to become the administrator of the server. For example, someone's T number in the team. **_Don't use a generic user like NPAUTO01 (we'll use that later as a regular user)_**. For example:
 
 * Username = **T958974**
 * Host = _do not change_
