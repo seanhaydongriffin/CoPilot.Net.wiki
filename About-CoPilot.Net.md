@@ -6,7 +6,7 @@ Software testing products often lack the features required to adequately automat
 
 CoPilot was designed to address this issue.
 
-In the same way a First Officer (Co-Pilot) "assists" a Pilot in control of an aircraft, CoPilot.Net compliments and assists QA professionals in the successful rollout of test automation solutions by providing much needed features often lacking in modern test management tools.
+In the same way a First Officer (Co-Pilot) "assists" a Pilot in control of an aircraft, CoPilot.Net compliments and assists QA professionals in the successful rollout of test automation solutions by providing much needed features often missing in modern test management tools.
 
 The core product provides the following support:
 
