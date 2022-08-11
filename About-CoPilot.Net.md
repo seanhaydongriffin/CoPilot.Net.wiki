@@ -10,11 +10,12 @@ In the same way a First Officer (Co-Pilot) "assists" a Pilot in control of an ai
 
 The core product provides the following support:
 
+* Multiple automation tools / frameworks (RFT / Selenium)
+* Multiple languages (Java / C#)
+* Multiple source control products (TFS / Git)
 * Multiple operating systems (Windows / Mac / Linux / iOS / Android)
 * Multiple test domains (Web / WinUI / Mainframe / HTTP / PDF)
 * Multiple browsers (Chrome / Firefox / Edge / Internet Explorer)
-* Multiple languages (Java / C#)
-* Multiple automation tools / frameworks (RFT / Selenium)
 * CI/CD integration (via a CLI interface)
 * Multiple test management tools integration (via third party API interfaces)
 * Distributed test runs (across any number of network hosts and master-slave configurations)
