@@ -20,7 +20,7 @@ Close the Settings app to save your changes (above).
 
 ### Database panel
 
-| Widget &nbsp; &nbsp; &nbsp; &nbsp; | Type | Description |
+| Widget &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Type | Description |
 | :--- | :--- | :--- |
 | **Hostname** | Textbox | The name of the computer (server) hosting the CoPilot database |
 | **Username** | Textbox | The name of the user (DB admin) to connect to the CoPilot database |
