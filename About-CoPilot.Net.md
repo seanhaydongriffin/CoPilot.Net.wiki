@@ -14,3 +14,7 @@ Its vast support includes:
 * Multiple languages (Java / C#)
 * Multiple automation tools / frameworks (RFT / Selenium)
 * Distributed test runs (across any number of network hosts and master-slave configurations)
+* High scalability (run multiple concurrent CoPilot instances with central reporting)
+* Dynamic decentralised test data sharing (share data over multiple configurations in realtime)
+* CI/CD integration
+
