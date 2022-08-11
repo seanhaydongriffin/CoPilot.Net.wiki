@@ -41,6 +41,12 @@
 * [User Interface](Adapter#user-interface)
   * [Main GUI](Adapter#main-gui)
 
+# CI/CD Integration
+
+# Test Management Integration
+
+* [TestRail](TestRail)
+
 # FAQ
 
 * [TBD](FAQ)
