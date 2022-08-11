@@ -19,9 +19,10 @@ The core product provides the following support:
 * Dynamic decentralised test data sharing (share data over multiple configurations in realtime)
 * CI/CD integration
 
-For organisations needing more, Copilot also includes basic test management facilities to 
+For organisations needing more, Copilot includes several more features that allows it to operate as a lightweigth test management tool, including:
 
-
-also delivers features equivalent to those provided in other commercial tools
-
-CoPilot also provides entry level 
+* Test projects
+* Test environments
+* Project iterations (ie. sprints)
+* Test results and logs
+* Test reporting
