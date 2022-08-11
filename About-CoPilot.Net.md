@@ -1,6 +1,6 @@
 CoPilot.Net is a suite of test execution tools for the Windows desktop.
 
-## So, why CoPilot.Net?
+### So, why CoPilot.Net?
 
 It supports:
 
