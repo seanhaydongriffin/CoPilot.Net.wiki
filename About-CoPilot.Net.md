@@ -12,7 +12,7 @@ The core product provides the following support:
 
 * Multiple automation tools / frameworks (RFT / Selenium)
 * Multiple languages (Java / C#)
-* Multiple source control products (TFS / Git)
+* Multiple source control technologies (TFS / Git)
 * Multiple operating systems (Windows / Mac / Linux / iOS / Android)
 * Multiple test domains (Web / WinUI / Mainframe / HTTP / PDF)
 * Multiple browsers (Chrome / Firefox / Edge / Internet Explorer)
