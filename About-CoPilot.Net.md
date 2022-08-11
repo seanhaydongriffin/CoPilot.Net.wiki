@@ -13,7 +13,7 @@ existing enterprise test management
 
 or even replace existing test solutions in executing and reporting on automated tests. 
 
-Its vast support includes:
+The core product provides the following support:
 
 * Multiple operating systems (Windows / Mac / Linux / iOS / Android)
 * Multiple test domains (Web / WinUI / Mainframe / HTTP / PDF)
