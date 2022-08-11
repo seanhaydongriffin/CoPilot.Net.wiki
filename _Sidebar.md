@@ -1,7 +1,7 @@
 # Intro
 
-* [About CoPilot](about-copilot)
-* [Who uses CoPilot](who-uses-copilot)
+* [About CoPilot.Net](about-copilot)
+* [Who uses CoPilot.Net](who-uses-copilot)
 
 # Getting Started
 
