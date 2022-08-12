@@ -32,13 +32,15 @@
 
 # Run Execution Group App
 
-* [Getting Started](Run-Execution-Group#getting-started)
+* [About the app](Run-Execution-Group#about-the-app)
+* [How to run the app](Run-Execution-Group#how-to-run-the-app)
 * [User Interface](Run-Execution-Group#user-interface)
   * [Main GUI](Run-Execution-Group#main-gui)
 
 # Adapter App
 
-* [Getting Started](Adapter#getting-started)
+* [About the app](Adapter#about-the-app)
+* [How to run the app](Adapter#how-to-run-the-app)
 * [User Interface](Adapter#user-interface)
   * [Main GUI](Adapter#main-gui)
 
