@@ -8,7 +8,7 @@ https://github.com/seanhaydongriffin/CoPilot.Net/releases
 
 Open the CoPilot **Settings** app.
 
-In the Source Control panel change **Product** to **Git** then **URL** to **https://github.com/janison/test-automation.git**.
+In the Source Control panel change **Product** to **Git** then **URL** to the URL of your test automation repository in Github (ie. **https://github.com/<organisation>/test-automation.git**).
 
 Set **Username** to your Github username.  Password needs to be set to a **Personal Access Token** from Github.  Login to your Github account in a browser.  Go to **Settings** (under your profile in Github) ...
 
