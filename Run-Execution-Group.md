@@ -103,7 +103,7 @@ Any message containing **UPDATE machine SET run_ids** is an instruction to the C
 
 Take the following example:
 
-```
+```csharp
 DBConnect.Update("UPDATE machine SET run_ids = '[{"p":"18","eg":"398","egFst":1,"egs":14869,"egsDel":""}]', run_auto_archive_script_logs = 0 WHERE host_name = 'azureauto57';"
 ```
 
