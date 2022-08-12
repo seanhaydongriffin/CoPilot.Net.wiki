@@ -1,4 +1,4 @@
-# Getting Started
+# About the app
 
 The **Run Execution Group** app is a program that runs a single execution group from CoPilot.
 
