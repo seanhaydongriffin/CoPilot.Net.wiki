@@ -1,4 +1,6 @@
-# Getting Started
+# About the app
+
+# How to run the app
 
 The first time you use CoPilot you should open the Settings app and configure it's connections before use.
 
