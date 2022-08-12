@@ -21,7 +21,8 @@
 
 # CoPilot App
 
-* [Getting Started](CoPilot#getting-started)
+* [About the app](CoPilot#about-the-app)
+* [How to run the app](CoPilot#how-to-run-the-app)
 * [User Interface](CoPilot#user-interface)
   * [Main GUI](CoPilot#main-gui)
   * [Manage Test Artifacts GUI](CoPilot#manage-test-artifacts-gui)
