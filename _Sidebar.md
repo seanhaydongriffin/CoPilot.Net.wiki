@@ -15,7 +15,8 @@
 
 # Settings App
 
-* [Getting Started](Settings#getting-started)
+* [About the app](Settings#about-the-app)
+* [How to run the app](Settings#how-to-run-the-app)
 * [User Interface](Settings#user-interface)
   * [Main GUI](Settings#main-gui)
 
