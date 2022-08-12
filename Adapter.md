@@ -1,6 +1,6 @@
 # Getting Started
 
-The CoPilot Adapter is an agent program that runs on the desktop of Slave machines.
+The CoPilot Adapter app is an agent program that runs on the desktop of Slave machines.
 
 It's purpose is to listen for and act on instructions sent to it by a Master machine (CoPilot instance).
 
