@@ -1,4 +1,6 @@
-# Getting Started
+# About the app
+
+# How to run the app
 
 # User Interface
 
