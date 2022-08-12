@@ -43,8 +43,8 @@
 
 # Source Control Integration
 
-* [Git](Git-Integration)
-* [TFS](TFS-Integration)
+* [Git Integration](Git-Integration)
+* [TFS Integration](TFS-Integration)
 
 # Scheduler Integration
 
