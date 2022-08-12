@@ -41,6 +41,11 @@
 * [User Interface](Adapter#user-interface)
   * [Main GUI](Adapter#main-gui)
 
+# Source Control Integration
+
+* [Git](Git-Integration)
+* [TFS](TFS-Integration)
+
 # Scheduler Integration
 
 # CI/CD Integration
