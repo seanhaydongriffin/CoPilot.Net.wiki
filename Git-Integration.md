@@ -18,7 +18,7 @@ Go to **Developer Settings** and **Personal access tokens** ...
 
 ![image](https://user-images.githubusercontent.com/28795922/175851228-2af3a556-d353-43dc-95db-a05898035de8.png)
 
-Create a new token for use with CoPilot.  Once created click **Configure SSO** and Authorise it's use in the Janison organisation.
+Create a new token for use with CoPilot.  If your organisation requires SSO then additionally click **Configure SSO** and Authorise.
 
 Put this token into the **Password** field in the CoPilot Settings GUI.  The Settings GUI should now look something like this ...
 
