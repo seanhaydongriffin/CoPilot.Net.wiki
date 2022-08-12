@@ -141,3 +141,6 @@ The JSON string above can be read as follows.
     </tr>
 </table>
 
+So the example above therefore means ... instruct machine named **azureauto57** to run the script with ID **14869** from the execution group **398** of project **18**.  All these IDs can be found in the associated Execution Group GUI in Copilot.
+
+The log for the Adapter app running on the same machine (above) should then record the same JSON string 
