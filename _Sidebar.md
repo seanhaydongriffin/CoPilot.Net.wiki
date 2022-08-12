@@ -25,7 +25,7 @@
 * [About the app](CoPilot#about-the-app)
 * [How to run the app](CoPilot#how-to-run-the-app)
 * [User Interface](CoPilot#user-interface)
-  * [Main GUI](CoPilot#main-gui)
+  * [Manage Machines (Main) GUI](CoPilot#main-gui)
   * [Manage Test Artifacts GUI](CoPilot#manage-test-artifacts-gui)
   * [Manage Execution Groups GUI](CoPilot#manage-execution-groups-gui)
     * [Create Execution Group GUI](CoPilot#create-execution-group-gui)
