@@ -12,7 +12,19 @@ From the **Manage Execution Groups** GUI in CoPilot select a single execution gr
 
 ![image](https://user-images.githubusercontent.com/28795922/184266742-35802f31-406b-4a91-b8ff-391e24ffe558.png)
 
-The Build Deploy and Run Execution Group button
+The **Build Deploy and Run Execution Group** button
+
+![image](https://user-images.githubusercontent.com/28795922/184266880-55b53c0d-49fb-4439-b290-dd4457044072.png)
+
+The **Deploy Build and Run Execution Group** button
+
+![image](https://user-images.githubusercontent.com/28795922/184266919-e8afcd79-4302-4996-b67d-837c7cc8aca4.png)
+
+The **Run Execution Group** button
+
+
+
+
 
 # User Interface
 
