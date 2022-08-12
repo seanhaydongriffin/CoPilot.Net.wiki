@@ -12,6 +12,10 @@ From the **Manage Execution Groups** GUI in CoPilot select a single execution gr
 
 Click one of the following three buttons in the Run panel according to how you want to run the execution group.
 
+|   |   |
+|---|---|
+|aaa|bbb|
+
 ![image](https://user-images.githubusercontent.com/28795922/184266742-35802f31-406b-4a91-b8ff-391e24ffe558.png)
 
 The **Build Deploy and Run Execution Group** button
