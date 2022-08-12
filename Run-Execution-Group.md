@@ -27,6 +27,10 @@ Click one of the following three buttons in the Run panel according to how you w
     </tr>
 </table>
 
+## Running the app from CLI
+
+
+
 # User Interface
 
 ## Main GUI
@@ -82,3 +86,23 @@ Click one of the following three buttons in the Run panel according to how you w
 | **Passed** | Button | Change the state of the selected script(s) to Passed |
 | **Failed** | Button | Change the state of the selected script(s) to Failed |
 | **Excluded** | Button | Change the state of the selected script(s) to Excluded |
+
+# Troubleshooting
+
+If you find issues in a test run (ie. the app runs a script but the target machine does not respond) then the app logs can help investigate the problem.
+
+A log is captured in realtime when the app is run.  Logs are stored in the same folder as the CoPilot app.  The log file will have the following name convention:
+
+**RunExecutionGroup-P<project id>-EG<execution group id>.log**
+
+Where **<project id>** is the identifier of the project and **<execution group id>** is the identifier of the execution group within that project.
+
+The log comprises of messages with date time stamps.
+
+Any message containing **UPDATE machine SET run_ids** is an instruction to the CoPilot DB for a machine to run a script.
+
+Take the following example:
+
+`DBConnect.Update("UPDATE machine SET run_ids = '[{"p":"18","eg":"398","egFst":1,"egs":14869,"egsDel":""}]', run_auto_archive_script_logs = 0 WHERE host_name = 'azureauto57';"`
+
+
