@@ -29,7 +29,7 @@
     * [Create Execution Group GUI](CoPilot#create-execution-group-gui)
     * [Update Execution Group GUI](CoPilot#update-execution-group-gui)
 
-# Running Exe Group App
+# Run Execution Group App
 
 * [Getting Started](Running-Exe-Group#getting-started)
 * [User Interface](Running-Exe-Group#user-interface)
