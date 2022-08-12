@@ -97,12 +97,12 @@ A log is captured in realtime when the app is run.  Logs are stored in the same 
 
 <table align="center">
     <tr>
-        <td align="left" width="30%">&lt;project id&gt;</td>
-        <td align="left" width="70%">is the identifier of the project</td>
+        <td align="left">&lt;project id&gt;</td>
+        <td align="left">is the identifier of the project</td>
     </tr>
     <tr>
-        <td align="left" width="30%">&lt;execution group id&gt;</td>
-        <td align="left" width="70%">is the identifier of the execution group within that project</td>
+        <td align="left">&lt;execution group id&gt;</td>
+        <td align="left">is the identifier of the execution group within that project</td>
     </tr>
 </table>  
 
