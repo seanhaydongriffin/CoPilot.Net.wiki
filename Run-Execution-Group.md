@@ -95,7 +95,7 @@ A log is captured in realtime when the app is run.  Logs are stored in the same 
 
 **RunExecutionGroup-P\<project id>-EG\<execution group id>.log**
 
-<table align="left">
+<table align="center">
     <tr>
         <td align="left" width="30%">&lt;project id&gt;</td>
         <td align="left" width="70%">is the identifier of the project</td>
