@@ -116,10 +116,28 @@ Take the following example:
 DBConnect.Update("UPDATE machine SET run_ids = '[{"p":"18","eg":"398","egFst":1,"egs":14869,"egsDel":""}]', run_auto_archive_script_logs = 0 WHERE host_name = 'azureauto57';"
 ```
 
-The JSON string above can be read as follows:
+The JSON string above can be read as follows.
 
-p = project ID (of the script to run)
-eg = execution group ID (of the script to run)
-egFst = is this the first script run in the execution group (I think) - not important
-egs = execution group script ID (of the script to run)
-egsDel = post run delay (of the script to run)
+<table align="center">
+    <tr>
+        <td align="left">p</td>
+        <td align="left">is the identifier of the project containing the script to run</td>
+    </tr>
+    <tr>
+        <td align="left">eg</td>
+        <td align="left">is the identifier of the execution group containing the script to run</td>
+    </tr>
+    <tr>
+        <td align="left">egFst</td>
+        <td align="left">is this the first script run in the execution group (I think) - not important</td>
+    </tr>
+    <tr>
+        <td align="left">egs</td>
+        <td align="left">execution group script ID (of the script to run)</td>
+    </tr>
+    <tr>
+        <td align="left">egsDel</td>
+        <td align="left">post run delay (of the script to run)</td>
+    </tr>
+</table>
+
