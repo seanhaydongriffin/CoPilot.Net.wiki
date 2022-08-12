@@ -12,6 +12,7 @@
 * [Testing Your Database Connection](Testing-Your-Database-Connection)
 * [The CoPilot Suite](The-CoPilot-Suite)
 * [How Tests Are Executed](How-Tests-Are-Executed)
+* [Glossary](Glossary)
 
 # Settings App
 
