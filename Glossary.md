@@ -15,3 +15,5 @@ Note the glossary below is limited to CoPilot only and does not include terms fr
 | <a name="videolog">Video Log</a> | | A video capture of the run of a [Test Script](#testscript) within an [Execution Group](#executiongroup). Video log generation is controlled within the [Test Scripts](#testscript). Videos are in MP4 (web friendly) format. |
 | <a name="rdp">Remote Desktop Protocol</a> | | Also known as RDP. Software to remotely control another computer / machine. |
 | <a name="vnc">VNC</a> | | Software to remotely control another computer / machine. |
+| <a name="archivedlog">Archived Log</a> | | A [Script Log](#scriptlog) that has been archived offline (meaning downloaded to a computer for later archival). |
+| <a name="archive">Archive</a> | | To mark an artifact to no longer be used. The artifact is retained in CoPilot so it may be optionally unarchived at a later time. |
