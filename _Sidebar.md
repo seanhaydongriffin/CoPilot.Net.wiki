@@ -51,6 +51,7 @@
 # Test Management Integration
 
 * [TestRail Integration](TestRail-Integration)
+  * [Confluence Integration](TestRail-Confluence-Integration)
 * [QMetry Integration](QMetry-Integration)
 * [TestComplete Integration](TestComplete-Integration)
 * [Zephyr Integration](Zephyr-Integration)
@@ -58,7 +59,7 @@
 
 # Reporting Integration
 
-* [Confluence Integration](Confluence-Integration)
+
 
 # Device Notification Integration
 
