@@ -31,9 +31,9 @@
 
 # Run Execution Group App
 
-* [Getting Started](Running-Exe-Group#getting-started)
-* [User Interface](Running-Exe-Group#user-interface)
-  * [Main GUI](Running-Exe-Group#main-gui)
+* [Getting Started](Run-Execution-Group#getting-started)
+* [User Interface](Run-Execution-Group#user-interface)
+  * [Main GUI](Run-Execution-Group#main-gui)
 
 # Adapter App
 
