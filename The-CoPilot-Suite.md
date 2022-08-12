@@ -4,4 +4,4 @@ The following is a brief description of each application.
 
 | App | Description |
 | --- | --- |
-| Settings | The app for configuring global settings in CoPilot |
+| [Settings](Settings#about-the-app) | The app for configuring global settings in CoPilot |
