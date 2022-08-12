@@ -97,7 +97,7 @@ A log is captured in realtime when the app is run.  Logs are stored in the same 
 
 <table align="center">
     <tr>
-        <td align="left">\<project id\></td>
+        <td align="left">&lt;project id&gt;</td>
         <td align="left">is the identifier of the project</td>
     </tr>
 </table>
