@@ -14,14 +14,12 @@ Click one of the following three buttons in the Run panel according to how you w
 
 <table align="center">
     <tr>
-        <td align="center"><img src="docs/img1.png?raw=true" alt="some text"></td>
-        <td align="center">Some other text</td>
-        <td align="center">More text</td>
+        <td align="center">![image](https://user-images.githubusercontent.com/28795922/184266742-35802f31-406b-4a91-b8ff-391e24ffe558.png)</td>
+        <td align="center">The **Build Deploy and Run Execution Group** button</td>
     </tr>
     <tr>
         <td align="center"><img src="docs/img2.png?raw=true" alt="some text"></td>
         <td align="center">Some other text 2</td>
-        <td align="center">More text 2</td>
     </tr>
 </table>
 
@@ -29,9 +27,9 @@ Click one of the following three buttons in the Run panel according to how you w
 |---|---|
 |aaa|bbb|
 
-![image](https://user-images.githubusercontent.com/28795922/184266742-35802f31-406b-4a91-b8ff-391e24ffe558.png)
 
-The **Build Deploy and Run Execution Group** button
+
+
 
 ![image](https://user-images.githubusercontent.com/28795922/184266880-55b53c0d-49fb-4439-b290-dd4457044072.png)
 
