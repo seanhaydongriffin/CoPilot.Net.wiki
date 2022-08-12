@@ -2,4 +2,4 @@ Note the glossary below is limited to CoPilot only and does not include terms fr
 
 | Term | Link | Description |
 | --- | --- | --- |
-| Project | | The top level artifact in CoPilot.  A collection of artifacts relating to a specific software project and / or release involved in automated testing |
+| Project | | A top level artifact comprising of a collection of other artifacts relating to a specific software project and / or release requiring automated testing |
