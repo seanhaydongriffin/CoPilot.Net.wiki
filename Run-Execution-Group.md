@@ -95,16 +95,16 @@ A log is captured in realtime when the app is run.  Logs are stored in the same 
 
 **RunExecutionGroup-P\<project id>-EG\<execution group id>.log**
 
-<table align="center">
+<table align="left">
     <tr>
         <td align="left">&lt;project id&gt;</td>
         <td align="left">is the identifier of the project</td>
     </tr>
+    <tr>
+        <td align="left">&lt;execution group id&gt;</td>
+        <td align="left">is the identifier of the execution group within that project</td>
+    </tr>
 </table>
-
-
-
-Where **<project id>** is the identifier of the project and **<execution group id>** is the identifier of the execution group within that project.
 
 The log comprises of messages with date time stamps.
 
