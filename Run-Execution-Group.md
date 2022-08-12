@@ -18,30 +18,14 @@ Click one of the following three buttons in the Run panel according to how you w
         <td align="center">The <b>Build Deploy and Run Execution Group</b> button</td>
     </tr>
     <tr>
-        <td align="center"><img src="docs/img2.png?raw=true" alt="some text"></td>
-        <td align="center">Some other text 2</td>
+        <td align="center"><img src="https://user-images.githubusercontent.com/28795922/184266880-55b53c0d-49fb-4439-b290-dd4457044072.png"></td>
+        <td align="center">The <b>Deploy Build and Run Execution Group</b> button</td>
+    </tr>
+    <tr>
+        <td align="center"><img src="https://user-images.githubusercontent.com/28795922/184266919-e8afcd79-4302-4996-b67d-837c7cc8aca4.png"></td>
+        <td align="center">The <b>Run Execution Group</b> button</td>
     </tr>
 </table>
-
-|   |   |
-|---|---|
-|aaa|bbb|
-
-
-
-
-
-![image](https://user-images.githubusercontent.com/28795922/184266880-55b53c0d-49fb-4439-b290-dd4457044072.png)
-
-The **Deploy Build and Run Execution Group** button
-
-![image](https://user-images.githubusercontent.com/28795922/184266919-e8afcd79-4302-4996-b67d-837c7cc8aca4.png)
-
-The **Run Execution Group** button
-
-
-
-
 
 # User Interface
 
