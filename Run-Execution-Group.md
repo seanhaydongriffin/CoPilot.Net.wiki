@@ -95,6 +95,15 @@ A log is captured in realtime when the app is run.  Logs are stored in the same 
 
 **RunExecutionGroup-P<project id>-EG<execution group id>.log**
 
+<table align="center">
+    <tr>
+        <td align="left">\<project id\></td>
+        <td align="left">is the identifier of the project</td>
+    </tr>
+</table>
+
+
+
 Where **<project id>** is the identifier of the project and **<execution group id>** is the identifier of the execution group within that project.
 
 The log comprises of messages with date time stamps.
@@ -107,4 +116,10 @@ Take the following example:
 DBConnect.Update("UPDATE machine SET run_ids = '[{"p":"18","eg":"398","egFst":1,"egs":14869,"egsDel":""}]', run_auto_archive_script_logs = 0 WHERE host_name = 'azureauto57';"
 ```
 
+The JSON string above can be read as follows:
 
+p = project ID (of the script to run)
+eg = execution group ID (of the script to run)
+egFst = is this the first script run in the execution group (I think) - not important
+egs = execution group script ID (of the script to run)
+egsDel = post run delay (of the script to run)
