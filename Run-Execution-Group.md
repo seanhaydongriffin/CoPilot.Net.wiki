@@ -14,15 +14,15 @@ Click one of the following three buttons in the Run panel according to how you w
 
 <table align="center">
     <tr>
-        <td align="center" width="50" height="50"><img src="https://user-images.githubusercontent.com/28795922/184266742-35802f31-406b-4a91-b8ff-391e24ffe558.png" width="50" height="50"></td>
+        <td align="center" width="50"><img src="https://user-images.githubusercontent.com/28795922/184266742-35802f31-406b-4a91-b8ff-391e24ffe558.png"></td>
         <td align="left">Click the <b>Build Deploy and Run Execution Group</b> button to build the project locally, deploy the build to the slave machines via robust file copy over UNC (\\hostname\shared folder) and begin running the execution group</td>
     </tr>
     <tr>
-        <td align="center"><img src="https://user-images.githubusercontent.com/28795922/184266880-55b53c0d-49fb-4439-b290-dd4457044072.png"></td>
+        <td align="center" width="50"><img src="https://user-images.githubusercontent.com/28795922/184266880-55b53c0d-49fb-4439-b290-dd4457044072.png"></td>
         <td align="left">Click the <b>Deploy Build and Run Execution Group</b> button</td>
     </tr>
     <tr>
-        <td align="center"><img src="https://user-images.githubusercontent.com/28795922/184266919-e8afcd79-4302-4996-b67d-837c7cc8aca4.png"></td>
+        <td align="center" width="50"><img src="https://user-images.githubusercontent.com/28795922/184266919-e8afcd79-4302-4996-b67d-837c7cc8aca4.png"></td>
         <td align="left">Click the <b>Run Execution Group</b> button</td>
     </tr>
 </table>
