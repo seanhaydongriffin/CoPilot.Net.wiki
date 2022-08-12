@@ -52,6 +52,9 @@
 
 # Scheduler Integration
 
+* [Task Scheduler Integration](Task-Scheduler-Integration)
+* [System Scheduler Integration](System-Scheduler-Integration)
+
 # CI/CD Integration
 
 * [TeamCity Integration](TeamCity-Integration)
