@@ -9,3 +9,5 @@ Note the glossary below is limited to CoPilot only and does not include terms fr
 | <a name="testenvironment">Test Environment</a> | | An artifact that represents an existing environment used for testing.  Test Environments are linked to Execution Groups for the purposes of running tests with a data set matching that environment. [Mandatory] |
 | <a name="iteration">Iteration</a> | | An artifact that represents a software development iteration (ala sprint). [Optional] |
 | <a name="testscript">Test Script</a> | | The fully qualified name of an automated test script (developed in the associated test automation tool).  Test Scripts are added to Execution Groups for test execution purposes. [Mandatory] |
+| <a name="testcase">Test Case</a> | | An artifact comprising of [Test Scripts](#testscript) that collectively test a case or scenario in a system. [Optional] |
+| <a name="executiongroup">Execution Group</a> | | A collection of [Test Scripts](#testscript) (that may optionally form a [Test Case](#testcase)) for the purposes of execution.  Test Cases / Scripts are executed via Execution Groups. [Mandatory] |
