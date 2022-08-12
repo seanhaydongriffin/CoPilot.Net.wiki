@@ -22,6 +22,10 @@ The following is a brief definition of setting up TestRail for Agile Testing.
 
 ![image](https://user-images.githubusercontent.com/28795922/184149963-46273fad-bfb5-4f5a-9e8f-e7636e3fe0d0.png)
 
+## Configuring CoPilot for TestRail
+
+
+
 ## Integrating TestRail with CoPilot
 
 
