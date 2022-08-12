@@ -14,8 +14,8 @@ Click one of the following three buttons in the Run panel according to how you w
 
 <table align="center">
     <tr>
-        <td align="center">![image](https://user-images.githubusercontent.com/28795922/184266742-35802f31-406b-4a91-b8ff-391e24ffe558.png)</td>
-        <td align="center">The **Build Deploy and Run Execution Group** button</td>
+        <td align="center"><img src="https://user-images.githubusercontent.com/28795922/184266742-35802f31-406b-4a91-b8ff-391e24ffe558.png"></td>
+        <td align="center">The <b>Build Deploy and Run Execution Group</b> button</td>
     </tr>
     <tr>
         <td align="center"><img src="docs/img2.png?raw=true" alt="some text"></td>
