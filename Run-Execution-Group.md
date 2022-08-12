@@ -93,7 +93,7 @@ If you find issues in a test run (ie. the app runs a script but the target machi
 
 A log is captured in realtime when the app is run.  Logs are stored in the same folder as the CoPilot app.  The log file will have the following name convention:
 
-**RunExecutionGroup-P<project id>-EG<execution group id>.log**
+**RunExecutionGroup-P`<project id`>-EG`<execution group id`>.log**
 
 <table align="center">
     <tr>
