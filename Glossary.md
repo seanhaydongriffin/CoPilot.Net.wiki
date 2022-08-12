@@ -13,3 +13,5 @@ Note the glossary below is limited to CoPilot only and does not include terms fr
 | <a name="executiongroup">Execution Group</a> | | A collection of [Test Scripts](#testscript) (that may optionally form entire [Test Cases](#testcase)) specifically for the purposes of execution.  By running an execution group the test cases / scripts enclosed within are run according to it's definition. [Mandatory] |
 | <a name="scriptlog">Script Log</a> | | A detailed record of the run of a [Test Script](#testscript) within an [Execution Group](#executiongroup). A script log is generated for every test script that is run. |
 | <a name="videolog">Video Log</a> | | A video capture of the run of a [Test Script](#testscript) within an [Execution Group](#executiongroup). Video log generation is controlled within the [Test Scripts](#testscript). Videos are in MP4 (web friendly) format. |
+| <a name="rdp">Remote Desktop Protocol</a> | | Software to remotely control another computer / machine. |
+| <a name="vnc">VNC</a> | | Software to remotely control another computer / machine. |
