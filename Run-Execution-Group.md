@@ -106,6 +106,7 @@ A log is captured in realtime when the app is run.  Logs are stored in the same 
     </tr>
 </table>
 
+
 The log comprises of messages with date time stamps.
 
 Any message containing **UPDATE machine SET run_ids** is an instruction to the CoPilot DB for a machine to run a script.
