@@ -35,14 +35,14 @@ In a new record enter the following values...
 
 | Field Name | Value |
 | --- | --- |
-| schema_name | the name of the schema you created above |
-| path | the path to the automation project |
-| external_app | the name of the external test management app (ie. **TestRail**, **RQM**), otherwise **null** |
-| external_id | the identifier of the associated project in the external test management app, otherwise **null** |
-| external_name | the name of the associated project in the external test management app, otherwise **null** |
-| archived | **0** |
-| webhook_url | the URL of a webhook (see xxx for more details), otherwise **null** |
-| run_reports_url | the URL of a confluence page for reporting (see xxx for more details), otherwise **null** |
+| **schema_name** | the name of the schema you created above |
+| **path** | the path to the automation project |
+| **external_app** | the name of the external test management app (ie. **TestRail**, **RQM**), otherwise **null** |
+| **external_id** | the identifier of the associated project in the external test management app, otherwise **null** |
+| **external_name** | the name of the associated project in the external test management app, otherwise **null** |
+| **archived** | **0** |
+| **webhook_url** | the URL of a webhook (see xxx for more details), otherwise **null** |
+| **run_reports_url** | the URL of a confluence page for reporting (see xxx for more details), otherwise **null** |
 
 
 
