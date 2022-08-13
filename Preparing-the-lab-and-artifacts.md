@@ -15,7 +15,7 @@ Open MySQL Workbench and open the DB.
 
 From the **Server** menu click **Data Import**.
 
-Select **Import from Self-Contained File** and provide the path to [blank_release_1_se_project_StructureDump.sql](../../blob/main/blank_release_1_se_project_StructureDump.sql) (this file will exist in your CoPilot installation folder). Set the **New** button next to **Default Target Schema** and provide the name of a new schema to represent your project.
+Select **Import from Self-Contained File** and provide the path to [blank_release_1_se_project_StructureDump.sql](../blob/main/blank_release_1_se_project_StructureDump.sql) (this file will exist in your CoPilot installation folder). Set the **New** button next to **Default Target Schema** and provide the name of a new schema to represent your project.
 
 The schema name should consist of only alphanumeric characters and underscores (no spaces) and all lower case.
 
