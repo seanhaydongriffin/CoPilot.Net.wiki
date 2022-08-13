@@ -11,7 +11,7 @@ These will later be linked to execution groups for the purposes of running test 
 
 Defining a new project in CoPilot is an administration level activity.  Therefore this must be performed as either a root or DB Admin user in the MySQL DB itself.
 
-Open MySQL Workbench and open the DB.
+Open **MySQL Workbench** and open the **DB**.
 
 From the **Server** menu click **Data Import**.
 
