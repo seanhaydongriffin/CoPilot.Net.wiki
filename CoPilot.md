@@ -68,7 +68,7 @@ The Main GUI is both a location to manage Machines as well as a launchpad for th
 | **Execution Scheduler** | Button | Open the [Execution Scheduler](#Execution-Scheduler) |
 | **Execution Reporter** | Button | Open the [Execution Reporter](#Execution-Reporter) |
 | **Execution Monitor** | Button | Open the [Execution Monitor](#Execution-Monitor) |
-| **Settings** | Button | Open the [Settings](#about-the-app) app |
+| **Settings** | Button | Open the [Settings](Settings#about-the-app) app |
 
 ## Manage Test Artifacts GUI
 
