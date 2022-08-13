@@ -11,7 +11,6 @@
   * [CoPilot](Installation#copilot)
 * [Setup](Settings)
 * [Testing Your Database Connection](Testing-Your-Database-Connection)
-* [How Tests Are Executed](How-Tests-Are-Executed)
 * [Glossary](Glossary)
 
 # Settings App
@@ -36,6 +35,7 @@
 
 * [About the app](Run-Execution-Group#about-the-app)
 * [How to run the app](Run-Execution-Group#how-to-run-the-app)
+* [How Tests Are Executed](How-Tests-Are-Executed)
 * [User Interface](Run-Execution-Group#user-interface)
   * [Main GUI](Run-Execution-Group#main-gui)
 
