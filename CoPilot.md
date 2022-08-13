@@ -1,6 +1,20 @@
 # About the app
 
+This is the main CoPilot application which is responsible for managing all the test artifacts relating to the execution of automated tests.
+
+This includes:
+
+* Machines
+* Projects
+* Test Environments
+* Iterations
+* Test Scripts
+* Execution Groups
+* Script Logs
+
 # How to run the app
+
+
 
 # User Interface
 
