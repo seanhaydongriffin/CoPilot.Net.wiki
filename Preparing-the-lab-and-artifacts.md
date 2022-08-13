@@ -48,7 +48,11 @@ Click **Apply** to commit this new record.  The following is an example ...
 
 ![image](https://user-images.githubusercontent.com/28795922/184495328-d8cbf37f-aea2-4502-9813-f69743df02bd.png)
 
+The new project is now defined in CoPilot DB.
 
+To confirm the new project exists in Copilot, return to the CoPilot app, open the Manage Test Artifacts GUI, and select the new project (based on the path you entered above).  The following is an example of **ABC Release 1 Se project** created above ...
+
+![image](https://user-images.githubusercontent.com/28795922/184496202-539a0395-8260-42ca-9e90-6e2643dcdc7d.png)
 
 ## Defining Your Environments
 
