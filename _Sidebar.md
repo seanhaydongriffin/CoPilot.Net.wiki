@@ -9,7 +9,7 @@
 * [Installation](Installation)
   * [MySQL](Installation#mysql)
   * [CoPilot](Installation#copilot)
-* [Settings](Settings)
+* [Setup](Settings)
 * [Testing Your Database Connection](Testing-Your-Database-Connection)
 * [How Tests Are Executed](How-Tests-Are-Executed)
 * [Glossary](Glossary)
