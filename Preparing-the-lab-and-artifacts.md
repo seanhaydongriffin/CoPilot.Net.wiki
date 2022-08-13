@@ -29,7 +29,9 @@ In the **Navigator - Schemas** panel click the **Refresh** button and the schema
 
 Open a new **SQL tab** and **Execute** the following statement...
 
-**SELECT * FROM control_automation_machine.project;**
+```sql
+SELECT * FROM control_automation_machine.project;
+```
 
 In a new record enter the following values...
 
