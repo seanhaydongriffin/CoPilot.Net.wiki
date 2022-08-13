@@ -1,6 +1,6 @@
 CoPilot is a suite of applications that together perform the task of executing automated test cases.
 
-The following is a brief summary of each application.
+The following is a brief summary of each CoPilot application.
 
 | App | Description |
 | --- | --- |
