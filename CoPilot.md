@@ -22,6 +22,10 @@ or from the installation folder with the default location ...
 
 **C:\CoPilot.Net\CoPilot.exe**
 
+# How to create and update Machines
+
+Using the Create and Update button
+
 # User Interface
 
 ## Main GUI
@@ -40,7 +44,7 @@ The Main GUI is both a location to manage Machines and a launchpad for the manag
 | **Name** | Column | The (computer) name of the host machine |
 | **Last Boot Time** | Column | The last time the machine was booted |
 | **Comment** | Column | A comment regarding this host machine |
-| **Create** | Button | Add the details of an existing machine to CoPilot |
+| **<a name="maincreate">Create</a>** | Button | Add the details of an existing machine to CoPilot |
 | **Update** | Button | Update the details of the selected machine |
 | **Archive** | Button | Archive (soft delete) the selected machine from CoPilot |
 | **Refresh** | Button | Refresh the list of machines |
