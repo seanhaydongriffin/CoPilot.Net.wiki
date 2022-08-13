@@ -11,8 +11,8 @@
   * [CoPilot](Installation#copilot)
 * [Configuration](Settings)
 * [Testing Your Database Connection](Testing-Your-Database-Connection)
-* [Defining your Testing Artifacts](Defining-your-Testing-Artifacts)
-* [Running your first Execution Group](Settings)
+* [Defining your Lab and Artifacts](Defining-your-Lab-and-Artifacts)
+* [Running your first Execution Group](Running-your-first-Execution-Group)
 * [Next Steps](Settings)
 * [Glossary](Glossary)
 
