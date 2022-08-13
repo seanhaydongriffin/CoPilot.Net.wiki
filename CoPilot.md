@@ -26,7 +26,7 @@ or from the installation folder with the default location ...
 
 ## Main GUI
 
-The Main GUI is both a location to manage Machines as well as a launchpad for the management of other test artifacts.
+The Main GUI is both a location to manage Machines and a launchpad for the management of other test artifacts.
 
 ![image](https://user-images.githubusercontent.com/28795922/183586692-808569d2-63bf-4ea0-801c-306b6846d685.png)
 
