@@ -1,6 +1,6 @@
 # About the app
 
-The Settings app contains the main configuration that applies globally to the whole application suite.
+The Settings app contains configuration that applies globally to the whole application suite.
 
 # How to run the app
 
