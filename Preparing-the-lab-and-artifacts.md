@@ -17,9 +17,9 @@ From the **Server** menu click **Data Import**.
 
 Select **Import from Self-Contained File** and provide the path to [blank_release_1_se_project_StructureDump.sql](../blob/main/blank_release_1_se_project_StructureDump.sql) (this file will exist in your CoPilot installation folder). Set the **New** button next to **Default Target Schema** and provide the name of a new schema to represent your project.
 
-The schema name should consist of only alphanumeric characters and underscores (no spaces) and all lower case.
+The schema name should consist of only alphanumeric characters, underscores, no spaces, and all lower case, and exclude the prefix of "local".
 
-For example, if your project name is **ABC Release 1 Se project** then the associated schema name you should enter is **abc_release_1_se_project**.
+For example, if your project name is **local ABC Release 1 Se project** then the associated schema name you should enter is **abc_release_1_se_project**.
 
 Then click **Start Import**.
 
