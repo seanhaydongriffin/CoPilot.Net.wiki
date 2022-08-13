@@ -14,7 +14,13 @@ This includes:
 
 # How to run the app
 
-You can run CoPilot
+Run CoPilot from the Windows Start menu shortcut ...
+
+**Start -> Programs -> CoPilot.Net -> CoPilot**
+
+or from the installation folder with the default location ...
+
+**C:\CoPilot.Net\CoPilot.exe**
 
 # User Interface
 
