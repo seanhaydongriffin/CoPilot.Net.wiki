@@ -11,7 +11,29 @@ These will later be linked to execution groups for the purposes of running test 
 
 Defining new projects in CoPilot is an administration level activity.  Therefore this must be performed as either a root or DB Admin user in the MySQL DB itself.
 
-Open the DB in MySQL Workbench.
+Open MySQL Workbench and open the DB.
+
+From the **Server** menu click **Data Import**.
+
+Select **Import from Self-Contained File** and provide the path to **blank_release_1_se_project_StructureDump.sql** (this file will exist in your CoPilot installation folder). Set the **New** button next to **Default Target Schema** and provide the name of a new schema to represent your project.
+
+The schema name should consist of only alphanumeric characters and underscores (no spaces) and all lower case.
+
+For example, if your project name is **ABC Release 1 Se project** then the associated schema name you should enter is **abc_release_1_se_project**.
+
+Then click **Start Import**.
+
+![image](https://user-images.githubusercontent.com/28795922/184494280-5457ef92-3bdf-4d11-820c-4d10a3e81b6e.png)
+
+In the **Navigator - Schemas** panel click the **Refresh** button and the schema of this name should be displayed.
+
+Open a new SQL tab and Execute the following statement...
+
+**SELECT * FROM control_automation_machine.project;**
+
+In a new record enter the following field values...
+
+schema_name
 
 ## Defining Your Environments
 
