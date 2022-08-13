@@ -65,10 +65,10 @@ The Main GUI is both a location to manage Machines as well as a launchpad for th
 | **Manage Test Artifacts** | Button | Open the [Manage Test Artifacts GUI](#Manage-Test-Artifacts-GUI) |
 | **Manage Execution Groups** | Button | Open the [Manage Execution Groups GUI](#Manage-Execution-Groups-GUI) |
 | **Manage Automation Projects** | Button | Open the [Manage Automation Projects GUI](#Manage-Automation-Projects-GUI) |
-| **Execution Scheduler** | Button | Open the [Execution Scheduler](#Execution Scheduler) |
-| **Execution Reporter** | Button | Open the [Execution Reporter](#Execution Reporter) |
-| **Execution Monitor** | Button | Open the [Execution Monitor](#Execution Monitor) |
-| **Settings** | Button | Open the [Execution Monitor](#Execution Monitor) |
+| **Execution Scheduler** | Button | Open the [Execution Scheduler](#Execution-Scheduler) |
+| **Execution Reporter** | Button | Open the [Execution Reporter](#Execution-Reporter) |
+| **Execution Monitor** | Button | Open the [Execution Monitor](#Execution-Monitor) |
+| **Settings** | Button | Open the [Settings](#about-the-app) app |
 
 ## Manage Test Artifacts GUI
 
