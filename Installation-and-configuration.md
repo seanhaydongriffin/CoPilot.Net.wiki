@@ -42,7 +42,7 @@ Click **Apply**. You should see the **auto** user now in the **User Accounts** a
 
 From the **Server** menu click **Data Import**.
 
-Select **Import from Self-Contained File** and provide the path to **control_automation_machine_StructureDump.sql** (this file will exist in your CoPilot installation folder).  Set the **Default Target Schema** to **control_automation_machine** (if it does not already exist then click the **New** button and create it).  Click **Start Import**.
+Select **Import from Self-Contained File** and provide the path to [control_automation_machine_StructureDump.sql](../blob/main/control_automation_machine_StructureDump.sql) (this file will exist in your CoPilot installation folder).  Set the **Default Target Schema** to **control_automation_machine** (if it does not already exist then click the **New** button and create it).  Click **Start Import**.
 
 ![image](https://user-images.githubusercontent.com/28795922/184493907-ee6c36a3-cd3c-4072-8fc5-2a4536878f00.png)
 
