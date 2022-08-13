@@ -24,7 +24,10 @@ or from the installation folder with the default location ...
 
 # How to create and update Machines
 
-Using the [Create](#maincreate) and Update button
+Using the [Create](#maincreate) and [Update](#mainupdate) buttons in the Main GUI you can enter or update the details of machines that you have in your test lab:
+
+* [First Name](#mainfirstname) = a label or nickname for the host machine
+
 
 # User Interface
 
@@ -39,13 +42,13 @@ The Main GUI is both a location to manage Machines and a launchpad for the manag
 | Widget &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Type | Description |
 | :--- | :--- | :--- |
 | **ID** | Column | The identifier of the host machine |
-| **First Name** | Column | The label / nickname of the host machine |
+| **<a name="mainfirstname">First Name</a>** | Column | The label / nickname of the host machine |
 | **Host Type** | Column | The type of host |
 | **Name** | Column | The (computer) name of the host machine |
 | **Last Boot Time** | Column | The last time the machine was booted |
 | **Comment** | Column | A comment regarding this host machine |
 | **<a name="maincreate">Create</a>** | Button | Add the details of an existing machine to CoPilot |
-| **Update** | Button | Update the details of the selected machine |
+| **<a name="mainupdate">Update</a>** | Button | Update the details of the selected machine |
 | **Archive** | Button | Archive (soft delete) the selected machine from CoPilot |
 | **Refresh** | Button | Refresh the list of machines |
 | **Ping** | Button | Ping the selected machine |
