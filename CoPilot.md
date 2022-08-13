@@ -5,12 +5,12 @@ This is the main CoPilot application which is responsible for managing all the t
 This includes:
 
 * [Machines](Glossary#machine)
-* Projects
-* Test Environments
-* Iterations
-* Test Scripts
-* Execution Groups
-* Script Logs
+* [Projects](Glossary#project)
+* [Test Environments](Glossary#testenvironment)
+* [Iterations](Glossary#iteration)
+* [Test Scripts](Glossary#testscript)
+* [Execution Groups](Glossary#executiongroup)
+* [Script Logs](Glossary#scriptlog)
 
 # How to run the app
 
