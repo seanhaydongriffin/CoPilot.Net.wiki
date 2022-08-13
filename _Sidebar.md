@@ -7,8 +7,8 @@
 # Getting Started
 
 * [Installation and configuration](Installation-and-configuration)
-  * [MySQL](Installation#mysql)
-  * [CoPilot](Installation#copilot)
+  * [MySQL](Installation-and-configuration#mysql)
+  * [CoPilot](Installation-and-configuration#copilot)
 * [Configuration](Settings)
 * [Testing your database connection](Testing-your-database-connection)
 * [Preparing the lab and artifacts](Preparing-the-lab-and-artifacts)
