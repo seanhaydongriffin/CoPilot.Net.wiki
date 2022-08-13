@@ -31,6 +31,7 @@ Using the [Create](#maincreate) and [Update](#mainupdate) buttons in the Main GU
 * [Host Name](#mainhostname) = the real host name of the machine
 * [Comment](#maincomment) = a free text comment or more verbose description of the machine 
 
+Your machines will be displayed in the [Machines Panel](#mainmachinespanel) for you to manage anytime.
 
 # User Interface
 
@@ -40,7 +41,7 @@ The Main GUI is both a location to manage Machines and a launchpad for the manag
 
 ![image](https://user-images.githubusercontent.com/28795922/183586692-808569d2-63bf-4ea0-801c-306b6846d685.png)
 
-**Machines panel**
+**<a name="mainmachinespanel">Machines Panel</a>**
 
 | Widget &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Type | Description |
 | :--- | :--- | :--- |
