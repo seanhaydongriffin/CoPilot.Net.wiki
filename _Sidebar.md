@@ -11,8 +11,10 @@
   * [CoPilot](Installation#copilot)
 * [Configuration](Settings)
 * [Testing Your Database Connection](Testing-Your-Database-Connection)
-* [Defining your Test Lab (Machines)](Settings)
-* [Defining your Test Artifacts (Projects, Environments, Iterations, Scripts)](Settings)
+* [Defining your Test Lab](Settings)
+* [Defining your Test Artifacts](Settings)
+* [Defining your Execution Groups](Settings)
+* [Running your first Execution Group](Settings)
 * [Glossary](Glossary)
 
 # Settings App
