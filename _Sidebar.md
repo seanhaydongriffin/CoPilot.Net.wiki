@@ -10,7 +10,7 @@
   * [MySQL](Installation#mysql)
   * [CoPilot](Installation#copilot)
 * [Configuration](Settings)
-* [Testing your Database Connection](Testing-your-Database-Connection)
+* [Testing your database connection](Testing-your-database-connection)
 * [Preparing The Lab and Artifacts](Preparing-The-Lab-and-Artifacts)
 * [Running Your First Execution Group](Running-Your-First-Execution-Group)
 * [Next Steps](Next-Steps)
