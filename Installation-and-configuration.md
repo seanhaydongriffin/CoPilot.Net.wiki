@@ -1,6 +1,8 @@
 CoPilot requires MySQL as its Test Management Repository.
 
-# MySQL
+## MySQL
+
+### Installation
 
 Check if MySQL is already installed. Go to the Windows Start -> All Programs menu, and if MySQL already exists then you don't need to continue.
 
@@ -29,6 +31,8 @@ Click **Next**. Ignore **Plugins and Extensions** and click **Next**. Continue i
 
 In **MySQL Workbench**, test the connection by double-clicking on **Local instance MySQLXX**. You will be prompted for the root password. Enter the password you set for root above. If successful you should see a window like this ...
 
+### Configuration
+
 We now need to create the standard user with read + write access that Control Selenium Machine requires.
 
 Click **Users and Privileges**. Click **Add Account**. Type **auto** for Login Name and the same for **Password** and **Confirm Password**. In the **Administrative Roles** tab, under **Global Privileges** select only the following:
@@ -48,10 +52,17 @@ Select **Import from Self-Contained File** and provide the path to [control_auto
 
 In the **Navigator - Schemas** panel click the **Refresh** button and the schema named **control_automation_machine** should be displayed.
 
-# CoPilot
+## CoPilot
+
+### Installation
 
 Download and run the latest installer for CoPilot (setup.exe) from Github to all your test automation computers (including your own PC) from this location:
 
 [https://github.com/seanhaydongriffin/CoPilot.Net/releases/latest](https://github.com/seanhaydongriffin/CoPilot.Net/releases/latest)
+
+### Configuration
+
+
+### Testing your database connection
 
 
