@@ -1,5 +1,5 @@
 > **Note**
-> If you already have all your machines and artifacts (including execution groups) defined then skip this page.
+> If you already have all your machines and artifacts defined (including execution groups) then skip this page.
 
 ## Defining Your Machines
 
