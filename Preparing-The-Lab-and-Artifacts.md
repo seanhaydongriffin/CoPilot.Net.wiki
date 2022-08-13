@@ -4,7 +4,16 @@ Use the [Machines Panel](CoPilot#mainmachinespanel) to add the definitions of ac
 
 These will later be linked to execution groups for the purposes of running test scripts against these machines.
 
-## Defining Your Projects, Environments, Iterations and Scripts
+## Defining Your Projects
+
+
+## Defining Your Environments
+
+
+## Defining Your Iterations
+
+
+## Defining Your Scripts
 
 
 ## Creating Your Execution Groups
