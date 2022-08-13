@@ -55,6 +55,21 @@ The Main GUI is both a location to manage Machines as well as a launchpad for th
 | **View via VNC** | Button | _Deprecated_ |
 | **Interact via VNC** | Button | _Deprecated_ |
 
+**Footer (bottom) panel**
+
+| Widget &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Type | Description |
+| :--- | :--- | :--- |
+| **(Re)create R drive** | Button | _Deprecated_ |
+| **Start RFT** | Button | _Deprecated_ |
+| **Start Selenium** | Button | _Deprecated_ |
+| **Manage Test Artifacts** | Button | Open the [Manage Test Artifacts GUI](#Manage-Test-Artifacts-GUI) |
+| **Manage Execution Groups** | Button | Open the [Manage Execution Groups GUI](#Manage-Execution-Groups-GUI) |
+| **Manage Automation Projects** | Button | Open the [Manage Automation Projects GUI](#Manage-Automation-Projects-GUI) |
+| **Execution Scheduler** | Button | Open the [Execution Scheduler](#Execution Scheduler) |
+| **Execution Reporter** | Button | Open the [Execution Reporter](#Execution Reporter) |
+| **Execution Monitor** | Button | Open the [Execution Monitor](#Execution Monitor) |
+| **Settings** | Button | Open the [Execution Monitor](#Execution Monitor) |
+
 ## Manage Test Artifacts GUI
 
 ![image](https://user-images.githubusercontent.com/28795922/183586916-1e7237dc-12c6-464a-b569-241d24c6ecf8.png)
