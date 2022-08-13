@@ -44,6 +44,9 @@ In a new record enter the following values...
 | **webhook_url** | the URL of a webhook (see xxx for more details), otherwise **null** |
 | **run_reports_url** | the URL of a confluence page for reporting (see xxx for more details), otherwise **null** |
 
+Click **Apply** to commit this new record.  The following is an example ...
+
+![image](https://user-images.githubusercontent.com/28795922/184495328-d8cbf37f-aea2-4502-9813-f69743df02bd.png)
 
 
 
