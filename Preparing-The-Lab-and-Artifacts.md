@@ -1,9 +1,9 @@
-## Defining your Machines
+## Defining Your Machines
 
-CoPi
+Use the [Machines Panel](CoPilot#mainmachinespanel) to add the definitions of actual virtual or physical machines / computers (ie. Azure or Hyper-V VMs) on your network (see [How to create and update Machines](CoPilot#how-to-create-and-update-machines)).
 
-## Defining your Projects, Environments, Iterations and Scripts
+## Defining Your Projects, Environments, Iterations and Scripts
 
 
-## Creating your Execution Groups
+## Creating Your Execution Groups
 
