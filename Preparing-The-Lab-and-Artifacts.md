@@ -1,8 +1,5 @@
 > **Note**
-> This is a note
-
-> **Warning**
-> This is a warning
+> If you already have all your machines and artifacts (including execution groups) defined then skip this page.
 
 ## Defining Your Machines
 
