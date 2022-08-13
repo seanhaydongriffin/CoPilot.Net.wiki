@@ -1,8 +1,8 @@
-{% note %}
+> **Note**
+> This is a note
 
-**Note:** Owners and administrators can add outside collaborators to a repository.
-
-{% endnote %}
+> **Warning**
+> This is a warning
 
 ## Defining Your Machines
 
