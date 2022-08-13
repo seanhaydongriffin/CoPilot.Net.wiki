@@ -23,7 +23,7 @@ The core product provides the following support:
 * High scalability (run multiple concurrent CoPilot instances with central reporting)
 * Dynamic decentralised test data sharing (share data over multiple configurations in realtime)
 
-Copilot also includes several more features to make it a lightweight alternative / replacement for a larger commercial toolset.  These include:
+Copilot also includes several more features to make it a lightweight alternative or replacement for a larger commercial toolset.  These include:
 
 * Test project tracking
 * Test environment management
