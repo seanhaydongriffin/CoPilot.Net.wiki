@@ -73,7 +73,7 @@ The Main GUI is both a location to manage Machines and a launchpad for the manag
 | **(Re)create R drive** | Button | _Deprecated_ |
 | **Start RFT** | Button | _Deprecated_ |
 | **Start Selenium** | Button | _Deprecated_ |
-| **Manage Test Artifacts** | Button | Open the [Manage Test Artifacts GUI](#Manage-Test-Artifacts-GUI) |
+| **<a name="managetestartifacts">Manage Test Artifacts</a>** | Button | Open the [Manage Test Artifacts GUI](#Manage-Test-Artifacts-GUI) |
 | **Manage Execution Groups** | Button | Open the [Manage Execution Groups GUI](#Manage-Execution-Groups-GUI) |
 | **Manage Automation Projects** | Button | Open the [Manage Automation Projects GUI](#Manage-Automation-Projects-GUI) |
 | **Execution Scheduler** | Button | Open the [Execution Scheduler](#Execution-Scheduler) |
