@@ -9,7 +9,6 @@
 * [Installation and configuration](Installation-and-configuration)
   * [MySQL](Installation-and-configuration#mysql)
   * [CoPilot](Installation-and-configuration#copilot)
-* [Testing your database connection](Testing-your-database-connection)
 * [Preparing the lab and artifacts](Preparing-the-lab-and-artifacts)
 * [Running your first execution group](Running-your-first-execution-group)
 * [Next Steps](Next-Steps)
