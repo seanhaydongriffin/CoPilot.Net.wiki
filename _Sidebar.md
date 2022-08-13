@@ -15,6 +15,7 @@
 * [Defining your Test Artifacts](Settings)
 * [Defining your Execution Groups](Settings)
 * [Running your first Execution Group](Settings)
+* [Next Steps](Settings)
 * [Glossary](Glossary)
 
 # Settings App
