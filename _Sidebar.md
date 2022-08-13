@@ -12,7 +12,7 @@
 * [Configuration](Settings)
 * [Testing Your Database Connection](Testing-Your-Database-Connection)
 * [Preparing Your Lab and Artifacts](Preparing-Your-Lab-and-Artifacts)
-* [Running Your first Execution Group](Running-your-first-Execution-Group)
+* [Running Your First Execution Group](Running-Your-First-Execution-Group)
 * [Next Steps](Next-Steps)
 * [Glossary](Glossary)
 
