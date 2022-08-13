@@ -2,6 +2,7 @@
 
 * [About CoPilot.Net](About-CoPilot.Net)
 * [Who uses CoPilot.Net](Who-uses-CoPilot.Net)
+* [The CoPilot Suite](The-CoPilot-Suite)
 
 # Getting Started
 
@@ -10,7 +11,6 @@
   * [CoPilot](Installation#copilot)
 * [Settings](Settings)
 * [Testing Your Database Connection](Testing-Your-Database-Connection)
-* [The CoPilot Suite](The-CoPilot-Suite)
 * [How Tests Are Executed](How-Tests-Are-Executed)
 * [Glossary](Glossary)
 
