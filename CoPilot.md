@@ -24,7 +24,7 @@ or from the installation folder with the default location ...
 
 # How to create and update Machines
 
-Using the Create and Update button
+Using the [Create](#maincreate) and Update button
 
 # User Interface
 
