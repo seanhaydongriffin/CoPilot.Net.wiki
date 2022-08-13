@@ -27,7 +27,7 @@ Then click **Start Import**.
 
 In the **Navigator - Schemas** panel click the **Refresh** button and the schema of this name should be displayed.
 
-Open a new SQL tab and Execute the following statement...
+Open a new **SQL tab** and **Execute** the following statement...
 
 **SELECT * FROM control_automation_machine.project;**
 
