@@ -1,5 +1,7 @@
 # About the app
 
+The Settings app contains the main configuration that applies globally to the whole application suite.
+
 # How to run the app
 
 The first time you use CoPilot you should open the Settings app and configure it's connections before use.
