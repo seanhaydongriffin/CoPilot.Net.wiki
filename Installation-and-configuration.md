@@ -46,10 +46,12 @@ Select **Import from Self-Contained File** and provide the path to **control_aut
 
 ![image](https://user-images.githubusercontent.com/28795922/184493907-ee6c36a3-cd3c-4072-8fc5-2a4536878f00.png)
 
-
+In the **Navigator - Schemas** panel click the **Refresh** button and the schema named **control_automation_machine** should be displayed.
 
 # CoPilot
 
 Download and run the latest installer for CoPilot (setup.exe) from Github to all your test automation computers (including your own PC) from this location:
 
 [https://github.com/seanhaydongriffin/CoPilot.Net/releases/latest](https://github.com/seanhaydongriffin/CoPilot.Net/releases/latest)
+
+
