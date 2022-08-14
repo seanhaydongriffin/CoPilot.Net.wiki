@@ -33,6 +33,15 @@ Using the [Create](#maincreate) and [Update](#mainupdate) buttons in the Main GU
 
 Your machines will be displayed in the [Machines Panel](#mainmachinespanel) for you to manage anytime.
 
+## How to create and update Test Environments
+
+In the [Manage Test Artifacts GUI](#Manage-Test-Artifacts-GUI) and the [Test Environments panel](#testenvironmentspanel) use the [Create](#testenvironmentscreate) and [Update](#testenvironmentsupdate) buttons to enter or update the details of test environments that you use for testing:
+
+* [Name](#testenvironmentsname) = any name, preferably abbreviation like **ST** or **SIT** or **UAT**, for the test environment
+* [Description](#testenvironmentsdescription) = an optional description to further describe the environment
+
+Your environments will be displayed in the [Test Environments panel](#testenvironmentspanel) for you to manage anytime.
+
 ## User Interface
 
 ### Main GUI
@@ -106,10 +115,10 @@ The Main GUI is both a location to manage Machines and a launchpad for the manag
 | Widget &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Type | Description |
 | :--- | :--- | :--- |
 | **ID** | Column | The identifier of the test environment |
-| **Name** | Column | The name of the test environment |
-| **Description** | Column | A description for the test environment |
-| **Create** | Button | Add the details of a test environment to CoPilot |
-| **Update** | Button | Update the details of the selected test environment |
+| **<a name="testenvironmentsname">Name</a>** | Column | The name of the test environment |
+| **<a name="testenvironmentsdescription">Description</a>** | Column | A description for the test environment |
+| **<a name="testenvironmentscreate">Create</a>** | Button | Add the details of a test environment to CoPilot |
+| **<a name="testenvironmentsupdate">Update</a>** | Button | Update the details of the selected test environment |
 | **Archive** | Button | Archive (soft delete) the selected test environment from CoPilot |
 
 **Iterations panel**
