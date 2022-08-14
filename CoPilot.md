@@ -101,7 +101,7 @@ The Main GUI is both a location to manage Machines and a launchpad for the manag
 | **Name** | Textbox | The name of the associated project within the external application |
 | **Update** | Button | Update the associated project within the external application |
 
-**Test Environments panel**
+**<a name="testenvironmentspanel">Test Environments panel</a>**
 
 | Widget &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; &nbsp; | Type | Description |
 | :--- | :--- | :--- |
