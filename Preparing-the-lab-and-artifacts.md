@@ -5,7 +5,7 @@
 
 Use the [Machines Panel](CoPilot#mainmachinespanel) to add the definitions of actual virtual or physical machines / computers (ie. Azure or Hyper-V VMs) on your network.  See [How to create and update Machines](CoPilot#how-to-create-and-update-machines) for more details.
 
-These will later be linked to execution groups for the purposes of running test scripts against these machines.
+These will later be linked to test scripts withing execution groups for the purposes of running them against these machines.
 
 ## Defining Your Projects
 
@@ -58,9 +58,9 @@ To confirm the new project exists in Copilot, return to the CoPilot app, open th
 
 ## Defining Your Environments
 
-In the [Manage Test Artifacts](CoPilot#managetestartifacts) GUI use the [Test Environments Panel](CoPilot#testenvironmentspanel) to add the definitions of actual environments you use for testing.  See [How to create and update Machines](CoPilot#how-to-create-and-update-machines) for more details.
+In the [Manage Test Artifacts](CoPilot#managetestartifacts) GUI use the [Test Environments Panel](CoPilot#testenvironmentspanel) to add the definitions of actual environments you use for testing.  See [How to create and update Test Environments](CoPilot#how-to-create-and-update-test-environments) for more details.
 
-These will later be linked to execution groups for the purposes of running test scripts against these machines.
+These will later be linked to execution groups for the purposes of running test scripts against these environments.
 
 ## Defining Your Iterations
 
