@@ -58,6 +58,9 @@ To confirm the new project exists in Copilot, return to the CoPilot app, open th
 
 ## Defining Your Environments
 
+In the [Manage Test Artifacts](CoPilot#managetestartifacts) GUI use the [Test Environments Panel](CoPilot#testenvironmentspanel) to add the definitions of actual environments you use for testing.  See [How to create and update Machines](CoPilot#how-to-create-and-update-machines) for more details.
+
+These will later be linked to execution groups for the purposes of running test scripts against these machines.
 
 ## Defining Your Iterations
 
