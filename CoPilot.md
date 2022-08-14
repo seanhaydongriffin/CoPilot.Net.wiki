@@ -1,4 +1,4 @@
-# About the app
+## About the app
 
 This is the main CoPilot application which is responsible for managing all the test artifacts relating to the execution of automated tests.
 
@@ -12,7 +12,7 @@ This includes:
 * [Execution Groups](Glossary#executiongroup)
 * [Script Logs](Glossary#scriptlog)
 
-# How to run the app
+## How to run the app
 
 Run CoPilot from the Windows Start menu shortcut ...
 
@@ -22,7 +22,7 @@ or from the installation folder with the default location ...
 
 **C:\CoPilot.Net\CoPilot.exe**
 
-# How to create and update Machines
+## How to create and update Machines
 
 Using the [Create](#maincreate) and [Update](#mainupdate) buttons in the Main GUI you can enter or update the details of machines that you have in your test lab:
 
@@ -33,9 +33,9 @@ Using the [Create](#maincreate) and [Update](#mainupdate) buttons in the Main GU
 
 Your machines will be displayed in the [Machines Panel](#mainmachinespanel) for you to manage anytime.
 
-# User Interface
+## User Interface
 
-## Main GUI
+### Main GUI
 
 The Main GUI is both a location to manage Machines and a launchpad for the management of other test artifacts.
 
@@ -81,7 +81,7 @@ The Main GUI is both a location to manage Machines and a launchpad for the manag
 | **Execution Monitor** | Button | Open the [Execution Monitor](#Execution-Monitor) |
 | **Settings** | Button | Open the [Settings](Settings#about-the-app) app |
 
-## Manage Test Artifacts GUI
+### Manage Test Artifacts GUI
 
 ![image](https://user-images.githubusercontent.com/28795922/183586916-1e7237dc-12c6-464a-b569-241d24c6ecf8.png)
 
@@ -144,7 +144,7 @@ The Main GUI is both a location to manage Machines and a launchpad for the manag
 | :--- | :--- | :--- |
 | **Archived** | Checkbox | If checked all panels (Test Environment, Iterations, Test Scripts) will display only archived entries |
 
-## Manage Execution Groups GUI
+### Manage Execution Groups GUI
 
 ![image](https://user-images.githubusercontent.com/28795922/183588691-1e7be46d-95e3-4389-bec2-db8b1a67c517.png)
 
@@ -206,7 +206,7 @@ The Main GUI is both a location to manage Machines and a launchpad for the manag
 | :--- | :--- | :--- |
 | **Upload Results** | Button | Sends the last result for the selected execution group to the external test mgt tool |
 
-### Create Execution Group GUI
+#### Create Execution Group GUI
 
 ![image](https://user-images.githubusercontent.com/28795922/183589122-b4d3ab34-fe7d-4a83-951d-bf985602559c.png)
 
@@ -305,7 +305,7 @@ The Main GUI is both a location to manage Machines and a launchpad for the manag
 | **Archive Logs** | Button | Archive (download) the logs for the selected script(s) from CoPilot |
 | **Send Results** | Button | Send the latest results of the selected script(s) to the External Test Mgt Tool |
 
-### Update Execution Group GUI
+#### Update Execution Group GUI
 
 ![image](https://user-images.githubusercontent.com/28795922/183589427-96e593f8-af4d-48cf-b3af-bcc5016e8b3e.png)
 
